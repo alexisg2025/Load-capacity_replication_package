@@ -1,0 +1,2 @@
+Checks of s08f_consumption.py
+A-c: 12 economias (ARG BOL BRA BRB CHL COL CRI DOM HTI MEX PER PRY); M de ln LCF^c igual al de la version de consumo de curvature decomposition (M_LCFc.csv) en 12 de 12

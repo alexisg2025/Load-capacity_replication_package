@@ -1,0 +1,9 @@
+V0 A reproducida frente a A_pais.csv: max|dif| 1.39e-17 -> OK
+drift: estables ['COL', 'GUY', 'HTI']; kappa 846-20036; R2(x2|1,t,t2) 0.473-0.977
+Fieller: tipos con c_iZ {'bounded': 2, 'two_rays': 3, 'real_line': 16, 'empty': 0}; cobertura minima con 1,645 0.186-0.642; con c_iZ 0.715-0.992
+multiplicity: p corregidos minimos CRI 0.0073, CHL 0.1564, ARG 0.4614; rechazos Holm 0, BH 0
+V-SUR diagonal y varianza de LCF reproducidas: max dif relativa 3.89e-13 -> OK
+contributions: H1 (c_Pob > 0) con t > 1,645 en 17 de 21; tras Holm 16; H2 con t > 1,645 en 13; CAN H1 t: BOL 9.23, COL 27.26, ECU 11.25, PER 4.27
+direct regression: b2 > 0 con giro dentro en 3 de 21; L-M con 1,645 rechaza en ['GUY', 'HTI']; |t(d_Pob = -1)| > 1,96 en 12
+A5 CAN: theta 0.75, tau_g 0.03408; b2 BOL 0.392 (A 0.008), COL 0.561 (A 0.413), ECU 0.948 (A 0.754), PER 0.062 (A -0.117)
+A5 CAN6: theta 3.0, tau_g 9.289e-07; b2 BOL -0.157 (A 0.008), COL 0.232 (A 0.413), ECU 0.461 (A 0.754), PER -0.268 (A -0.117), CHL 0.633 (A 0.686), MEX 0.084 (A -0.123)

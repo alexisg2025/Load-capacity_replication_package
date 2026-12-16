@@ -1,0 +1,6 @@
+V12: recalculo independiente de la descomposicion (biblioteca estandar, logaritmos de cocientes)
+Base: master_v1.1.csv, SHA-256 236c0de1f8bec625e01a3775303ea29ef57208753305b33b7c17879dacde11c3
+economia: 132 filas (P, P1, P2, SV2; ambas versiones); diferencia maxima 5.523e-15
+bloque_media: 40 filas (P, P1, P2, SV2; ambas versiones); diferencia maxima 3.109e-15
+bloque_agregado: 40 filas (P, P1, P2, SV2; ambas versiones); diferencia maxima 3.442e-15
+V12 superada

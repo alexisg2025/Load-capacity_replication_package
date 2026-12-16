@@ -1,0 +1,6 @@
+Checks of s08b_components.py
+V-a ecuacion del LCF reestimada con c9_extracto frente a A_pais.csv, 21 paises: max|dif| 0.00e+00; anchos de banda o zonas distintos: 0
+V-d rango de ln y (1961-2023) frente a income_diagnostics.csv: max|dif| 0.00e+00
+Coherencia exacta con M comun (M^LCF_i): max|theta_LCF - (theta_BC - theta_EF)| 4.25e-12
+Bloques del LCF recalculados frente a A_bloques.csv: max|dif| (b2 y se) 0.00e+00
+V-b fm_c9 frente a fmols.fm_unit con indicador comun ('ct' y 'c'; 21 paises con la ecuacion del LCF y 50 series sinteticas con dos controles, semilla 20261115; 184 casos): max|dif| 0.00e+00

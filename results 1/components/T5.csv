@@ -1,0 +1,124 @@
+espec,control,dependiente,pais,grupo,gamma,se,t,zona,c_gamma_ref,tamano_condicional_cgamma_V1,nota,lectura
+A (1961-2023),v2x_pubcorr,ln LCF^p,ARG,resto,-0.243774,0.079430,-3.07,Z3,10.78,0.054,,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,BOL,CAN,-0.190089,0.124135,-1.53,Z2,3.69,0.492,,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,BRA,resto,0.371018,0.091303,4.06,Z3,10.09,0.047,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,BRB,resto,-0.439702,2.540510,-0.17,Z3,7.27,0.059,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,CHL,contraste,0.155910,0.299668,0.52,Z2,3.77,0.592,,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,COL,CAN,-0.057578,0.316470,-0.18,Z3,11.07,0.052,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,CRI,resto,-1.594443,0.652433,-2.44,Z3,10.39,0.054,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,DOM,resto,-0.088037,0.223654,-0.39,Z2,5.64,0.364,,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,ECU,CAN,0.026274,0.104706,0.25,Z3,9.98,0.046,,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,GTM,resto,0.233368,0.196696,1.19,Z2,4.61,0.573,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,GUY,resto,-0.448994,0.118128,-3.80,Z3,10.08,0.049,,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,HND,resto,0.074300,0.248443,0.30,Z3,10.59,0.043,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,HTI,resto,-0.266055,0.122959,-2.16,Z3,10.18,0.044,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,MEX,comparador,0.305298,0.113416,2.69,Z3,10.04,0.045,,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,NIC,resto,0.128854,0.111129,1.16,Z3,9.90,0.052,,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,PAN,resto,0.088095,0.086379,1.02,Z3,10.07,0.045,,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,PER,CAN,-2.247907,0.757191,-2.97,Z2,5.29,0.399,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,PRY,resto,0.805010,0.332176,2.42,Z3,10.08,0.055,,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,SUR,resto,1.109760,1.057969,1.05,Z1,2.83,0.187,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,TTO,resto,-6.551927,2.941330,-2.23,Z3,8.16,0.048,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln LCF^p,URY,resto,-0.817889,0.164743,-4.96,Z3,10.12,0.057,,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,ARG,resto,-0.004588,0.033651,-0.14,Z2,4.72,0.484,,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,BOL,CAN,-0.029343,0.023596,-1.24,Z3,9.23,0.052,,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,BRA,resto,-0.290433,0.072883,-3.98,Z3,10.09,0.047,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,BRB,resto,-0.505559,1.222852,-0.41,Z2,5.59,0.316,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,CHL,contraste,0.086438,0.035541,2.43,Z3,10.16,0.048,,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,COL,CAN,0.185703,0.056420,3.29,Z3,11.07,0.052,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,CRI,resto,0.335602,0.177171,1.89,Z2,5.09,0.425,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,DOM,resto,0.149691,0.183102,0.82,Z1,3.09,0.321,,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,ECU,CAN,-0.153143,0.045486,-3.37,Z3,9.98,0.046,,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,GTM,resto,0.173085,0.098584,1.76,Z3,10.93,0.061,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,GUY,resto,-0.074488,0.043393,-1.72,Z3,10.08,0.049,,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,HND,resto,-0.089450,0.194082,-0.46,Z3,10.59,0.043,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,HTI,resto,-0.396934,0.346302,-1.15,Z3,10.18,0.044,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,MEX,comparador,-0.208601,0.039269,-5.31,Z3,10.04,0.045,,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,NIC,resto,0.213348,0.039536,5.40,Z3,9.90,0.052,,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,PAN,resto,-0.054700,0.021172,-2.58,Z3,10.07,0.045,,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,PER,CAN,0.087073,0.033692,2.58,Z2,5.29,0.399,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,PRY,resto,0.231961,0.141602,1.64,Z3,10.08,0.055,,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,SUR,resto,0.028209,0.039210,0.72,Z3,11.64,0.059,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,TTO,resto,-0.019877,0.113090,-0.18,Z3,8.16,0.048,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,ln BC^tot,URY,resto,-0.266940,0.101284,-2.64,Z3,10.12,0.057,,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",ARG,resto,0.225990,0.085317,2.65,Z3,10.78,0.054,,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",BOL,CAN,0.172707,0.121211,1.42,Z1,2.66,0.125,,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",BRA,resto,-0.708331,0.144075,-4.92,Z3,10.09,0.047,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",BRB,resto,-0.065023,2.323324,-0.03,Z3,7.27,0.059,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",CHL,contraste,-0.064380,0.295764,-0.22,Z2,3.77,0.592,,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",COL,CAN,0.408437,0.363487,1.12,Z3,11.07,0.052,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",CRI,resto,2.432554,0.752417,3.23,Z3,10.39,0.054,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",DOM,resto,0.206626,0.158751,1.30,Z3,7.20,0.064,,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",ECU,CAN,-0.134434,0.125730,-1.07,Z3,9.98,0.046,,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",GTM,resto,-0.079629,0.226201,-0.35,Z2,4.61,0.573,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",GUY,resto,0.375616,0.125181,3.00,Z3,10.08,0.049,,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",HND,resto,-0.163749,0.181146,-0.90,Z2,3.98,0.603,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",HTI,resto,-0.006252,0.271964,-0.02,Z2,3.74,0.537,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",MEX,comparador,-0.463444,0.126394,-3.67,Z3,10.04,0.045,,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",NIC,resto,0.005774,0.118196,0.05,Z3,9.90,0.052,,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",PAN,resto,-0.134532,0.092804,-1.45,Z3,10.07,0.045,,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",PER,CAN,2.317204,0.757796,3.06,Z2,5.29,0.399,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",PRY,resto,-0.331628,0.284737,-1.16,Z3,10.08,0.055,,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",SUR,resto,-0.907008,1.013155,-0.90,Z1,2.83,0.187,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",TTO,resto,6.544321,2.939196,2.23,Z3,8.16,0.048,SNR < 1: gamma descriptivo,descriptiva
+A (1961-2023),v2x_pubcorr,"ln EF^p,tot",URY,resto,0.547991,0.134551,4.07,Z3,10.12,0.057,,descriptiva
+B (1992-2023),v2x_pubcorr,ln LCF^p,BOL,CAN,-0.080083,0.085834,-0.93,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln LCF^p,BOL,CAN,0.191484,0.068352,2.80,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln LCF^p,BRB,resto,0.678238,1.898402,0.36,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln LCF^p,BRB,resto,1.126924,0.381967,2.95,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln LCF^p,CHL,contraste,0.413081,0.962699,0.43,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln LCF^p,CHL,contraste,0.209321,0.335481,0.62,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln LCF^p,COL,CAN,-0.548669,0.359851,-1.52,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln LCF^p,COL,CAN,0.193632,0.140142,1.38,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln LCF^p,CRI,resto,0.757926,0.629191,1.20,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln LCF^p,CRI,resto,-0.012213,0.117223,-0.10,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln LCF^p,DOM,resto,-0.702645,0.272574,-2.58,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln LCF^p,DOM,resto,0.022778,0.184054,0.12,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln LCF^p,ECU,CAN,-0.721275,0.190829,-3.78,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln LCF^p,ECU,CAN,0.009903,0.166471,0.06,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln LCF^p,PAN,resto,-1.403915,0.956877,-1.47,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln LCF^p,PAN,resto,-0.417148,0.258117,-1.62,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln LCF^p,TTO,resto,-0.175918,2.511537,-0.07,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln LCF^p,TTO,resto,-0.333347,0.431032,-0.77,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln LCF^p,URY,resto,-0.751435,0.748643,-1.00,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln LCF^p,URY,resto,-1.145101,0.279905,-4.09,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln BC^tot,BOL,CAN,0.012246,0.012070,1.01,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln BC^tot,BOL,CAN,0.009771,0.009612,1.02,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln BC^tot,BRB,resto,-1.253336,1.062247,-1.18,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln BC^tot,BRB,resto,-0.011501,0.213729,-0.05,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln BC^tot,CHL,contraste,0.616678,0.171710,3.59,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln BC^tot,CHL,contraste,-0.045537,0.059837,-0.76,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln BC^tot,COL,CAN,0.078693,0.059406,1.32,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln BC^tot,COL,CAN,-0.052166,0.023135,-2.25,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln BC^tot,CRI,resto,0.245727,0.241997,1.02,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln BC^tot,CRI,resto,0.030145,0.045086,0.67,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln BC^tot,DOM,resto,-0.270882,0.175123,-1.55,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln BC^tot,DOM,resto,-0.200218,0.118251,-1.69,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln BC^tot,ECU,CAN,-0.034801,0.035947,-0.97,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln BC^tot,ECU,CAN,0.000670,0.031359,0.02,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln BC^tot,PAN,resto,-0.071749,0.065817,-1.09,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln BC^tot,PAN,resto,-0.006583,0.017754,-0.37,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln BC^tot,TTO,resto,0.073375,0.115954,0.63,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln BC^tot,TTO,resto,0.034378,0.019900,1.73,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,ln BC^tot,URY,resto,-0.611073,0.271356,-2.25,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,ln BC^tot,URY,resto,-0.042148,0.101456,-0.42,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,"ln EF^p,tot",BOL,CAN,0.152025,0.085773,1.77,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,"ln EF^p,tot",BOL,CAN,-0.145081,0.068303,-2.12,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,"ln EF^p,tot",BRB,resto,-1.094042,1.419180,-0.77,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,"ln EF^p,tot",BRB,resto,-0.794863,0.285546,-2.78,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,"ln EF^p,tot",CHL,contraste,0.203597,0.954854,0.21,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,"ln EF^p,tot",CHL,contraste,-0.254858,0.332747,-0.77,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,"ln EF^p,tot",COL,CAN,0.814823,0.311959,2.61,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,"ln EF^p,tot",COL,CAN,-0.199946,0.121490,-1.65,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,"ln EF^p,tot",CRI,resto,-0.512198,0.598137,-0.86,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,"ln EF^p,tot",CRI,resto,0.042357,0.111437,0.38,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,"ln EF^p,tot",DOM,resto,0.413385,0.246856,1.67,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,"ln EF^p,tot",DOM,resto,-0.203058,0.166688,-1.22,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,"ln EF^p,tot",ECU,CAN,0.680835,0.202303,3.37,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,"ln EF^p,tot",ECU,CAN,-0.024641,0.176480,-0.14,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,"ln EF^p,tot",PAN,resto,0.959423,0.988852,0.97,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,"ln EF^p,tot",PAN,resto,0.332102,0.266743,1.25,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,"ln EF^p,tot",TTO,resto,-0.397541,2.545500,-0.16,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,"ln EF^p,tot",TTO,resto,0.287091,0.436861,0.66,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),v2x_pubcorr,"ln EF^p,tot",URY,resto,0.140362,0.582245,0.24,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)
+B (1992-2023),logit_se_mod,"ln EF^p,tot",URY,resto,1.102953,0.217692,5.07,sin zona,,,C-4: tamano del t de gamma 22 % con rho = 0 (T = 33),descriptiva (C-4)

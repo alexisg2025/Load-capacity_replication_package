@@ -1,0 +1,14 @@
+Validaciones de la descomposicion (V0-V11; V12 en s06b_verify_decomposition.py)
+
+V0 superada: SHA-256 de master_v1.1.csv = 236c0de1f8bec625e01a3775303ea29ef57208753305b33b7c17879dacde11c3
+V1 superada: 1584 filas con clave unica; 21 economias en u_panel21 y 12 en u_ac12, iguales a la nota; bloques CAN (4), CHL, MEX y resto (15) iguales a la nota (sec. 4.1)
+V2 superada: BC, EFp, poblacion de la fuente, ln_lcf_p y lcf_p completos y positivos en 1961-2025 en las 21 economias; EFc, ln_lcf_c y lcf_c en las 12 de A-c
+V3 superada: 2145 pares economia-anio (1961-2025, ambas versiones); |ln_lcf - (ln BC - ln EF)| max = 0.000e+00; |ln_lcf - (ln BC - ln Pob - ln EF^pc)| max = 3.553e-15
+V4 superada: |D ln LCF (base) - (c_BC + c_Pob + c_EF)| max = 7.716e-15 en 397 filas de economia
+V6 superada: aditividad en los bloques, max = 5.107e-15 (media simple) y 5.884e-15 (agregado)
+V5 superada: P = P1 + P2 en 53 unidades (economias y bloques, ambas versiones), max = 2.220e-16
+V7 superada: suma de cuotas = 1 en 583 filas, max = 2.898e-14; 54 filas con |D ln LCF| < 0.05 sin cuotas (n. d.)
+V9 superada: ninguna fila de T1 usa 2024-2025; las 106 filas de SV3 llevan la marca E
+V8 (documental): per capita construido (total / poblacion de la fuente) frente al publicado (dos decimales), 1961-2023: bc_pc: max 0.00502 gha en 1323 celdas; 0 por encima de 0,0051; efp_pc: max 0.00500 gha en 1323 celdas; 0 por encima de 0,0051; efc_pc: max 0.00499 gha en 756 celdas; 0 por encima de 0,0051
+V10 (documental): |Pob fuente / Pob WPP 2024 - 1| en TTO, max 4.99e-06 (1961-2023) y 3.31e-06 (2024-2025); |Pob fuente / Pob WDI - 1| en las otras 20 economias, max 4.71e-06 (1961-2023) y 4.54e-06 (2024-2025)
+V11 pendiente: primera ejecucion; volver a ejecutar el script para comprobar la reproducibilidad

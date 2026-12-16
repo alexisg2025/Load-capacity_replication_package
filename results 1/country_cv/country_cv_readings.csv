@@ -1,0 +1,64 @@
+iso3,zona,c_iz,viable,lectura_lind_mehlum
+ARG,1,5.179676630684987,False,"descriptiva (t de cada extremo, 1,645 y c_iZ como referencia)"
+ARG,2,7.752271506045086,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+ARG,3,5.482496322268861,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+BOL,1,7.610564779364906,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+BOL,2,9.82099750334315,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+BOL,3,7.326127832237219,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+BRA,1,8.049178096565308,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+BRA,2,9.78296497617736,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+BRA,3,7.986940612439864,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+BRB,1,2.9972183038842872,True,confirmatoria al 5 %; un rechazo es evidencia de U
+BRB,2,7.03746711285923,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+BRB,3,5.791243393183757,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+CHL,1,7.6995921047561495,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+CHL,2,8.544655638692253,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+CHL,3,7.884217174591289,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+COL,1,8.35944918405501,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+COL,2,8.697376590831858,False,"descriptiva (t de cada extremo, 1,645 y c_iZ como referencia)"
+COL,3,8.868141589998007,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+CRI,1,8.677185179577545,False,"descriptiva (t de cada extremo, 1,645 y c_iZ como referencia)"
+CRI,2,10.374798227572052,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+CRI,3,8.65017619609999,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+DOM,1,3.3648889704348623,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+DOM,2,7.52410944137111,False,"descriptiva (t de cada extremo, 1,645 y c_iZ como referencia)"
+DOM,3,7.962012384366389,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+ECU,1,7.549175370412525,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+ECU,2,8.493086927408308,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+ECU,3,7.606234950057963,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+GTM,1,8.19578656335054,False,"descriptiva (t de cada extremo, 1,645 y c_iZ como referencia)"
+GTM,2,9.289831505656963,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+GTM,3,8.045330583916522,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+GUY,1,6.66877946078987,False,"descriptiva (t de cada extremo, 1,645 y c_iZ como referencia)"
+GUY,2,7.7395547983623025,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+GUY,3,7.040201093026296,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+HND,1,7.860169035262247,False,"descriptiva (t de cada extremo, 1,645 y c_iZ como referencia)"
+HND,2,9.011422912722367,False,"descriptiva (t de cada extremo, 1,645 y c_iZ como referencia)"
+HND,3,8.556177565997858,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+HTI,1,5.935617268762078,False,"descriptiva (t de cada extremo, 1,645 y c_iZ como referencia)"
+HTI,2,7.294653854051961,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+HTI,3,6.678089358309894,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+MEX,1,7.307636398767613,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+MEX,2,8.08277069360851,False,"descriptiva (t de cada extremo, 1,645 y c_iZ como referencia)"
+MEX,3,7.300519012477304,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+NIC,1,5.865329603599491,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+NIC,2,6.282865703546,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+NIC,3,5.327096563777573,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+PAN,1,7.983568362071913,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+PAN,2,8.374205613113663,False,"descriptiva (t de cada extremo, 1,645 y c_iZ como referencia)"
+PAN,3,8.079502158718586,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+PER,1,6.23351412867375,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+PER,2,7.330083674593259,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+PER,3,6.16151671849194,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+PRY,1,8.223984921396225,False,"descriptiva (t de cada extremo, 1,645 y c_iZ como referencia)"
+PRY,2,9.502679941296721,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+PRY,3,8.554627387982679,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+SUR,1,5.687025594693396,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+SUR,2,7.453143043291376,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+SUR,3,5.496216822387061,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+TTO,1,2.8643054196189337,True,confirmatoria al 5 %; un rechazo es evidencia de U
+TTO,2,7.122547221114947,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+TTO,3,6.358223975201475,False,"descriptiva (t de cada extremo, 1,645 y c_iZ como referencia)"
+URY,1,8.054043283055508,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+URY,2,8.978531293408823,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)
+URY,3,7.02500439506038,True,confirmatoria al 5 %; un rechazo es evidencia de U; el no rechazo no es informativo (C-9)

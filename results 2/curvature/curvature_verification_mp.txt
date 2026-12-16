@@ -1,0 +1,10 @@
+V4 en multiprecision (mpmath 1.4.1, 50 digitos), HTI, M = 5
+  LCF b1: multiprecision -2.86268759534745669; fmols -2.862687595328672; |dif| 1.88e-11
+  LCF b2: multiprecision 0.172934963318305231; fmols 0.1729349633171682; |dif| 1.14e-12
+  BC  b1: multiprecision 28.4644844307879068; fmols 28.46448443065208; |dif| 1.36e-10
+  BC  b2: multiprecision -1.72604037993453944; fmols -1.7260403799263233; |dif| 8.22e-12
+  Pob b1: multiprecision 5.83383301887640799; fmols 5.833833018845289; |dif| 3.11e-11
+  Pob b2: multiprecision -0.353593284286284187; fmols -0.3535932842844049; |dif| 1.88e-12
+  EF  b1: multiprecision -37.1610050450117703; fmols -37.161005044824414; |dif| 1.87e-10
+  EF  b2: multiprecision 2.25256862753912866; fmols 2.252568627527801; |dif| 1.13e-11
+  max|dif| de fmols frente a 50 digitos: 1.87e-10 (relativa 6.57e-12)

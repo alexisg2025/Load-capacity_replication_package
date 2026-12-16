@@ -1,0 +1,5 @@
+V-CAL BOL y ECU frente a calibration.json: max|dif| 2.91e-16 -> OK
+JAM: 1967-2023 (T = 57), ingreso ln_y_ppa2021 (id); mu 0.0069 sd 0.0428; phi_ols 0.846 phi~ 0.965 [0.822; 1.000]; p_E5 0.3764 R1 z_fm True; sigma 0.0133 r -0.068
+SLV: 1966-2023 (T = 58), ingreso ln_y_ppa2021 (id); mu 0.0091 sd 0.0402; phi_ols 0.863 phi~ 1.000 [0.834; 1.000]; p_E5 0.5576 R1 z_fm True; sigma 0.0317 r 0.238
+VEN: 1961-2014 (T = 54), ingreso wdi_kd (log); mu 0.0015 sd 0.0560; phi_ols 0.834 phi~ 0.963 [0.788; 1.000]; p_E5 0.4330 R1 z_fm True; sigma 0.0415 r 0.154
+VEN_MPD: 1961-2014 (T = 54), ingreso ln_mpd_gdppc (id); mu 0.0069 sd 0.0504; phi_ols 0.834 phi~ 0.963 [0.802; 1.000]; p_E5 0.4383 R1 z_fm True; sigma 0.0415 r 0.125

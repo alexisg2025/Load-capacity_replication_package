@@ -1,0 +1,5 @@
+hipotesis,conjunto,detalle,n,lectura
+H1,BOL COL ECU PER; CHL; MEX; mediana ALC-21,-b2^Pob > 0 en la CAN: 4 de 4 (BOL COL ECU PER); CHL +0.126274; MEX +0.309875; mediana ALC-21 +0.164980,4,apoyada
+H2,"b2^LCF > 0 y |t| >= 1,645",ARG cuota Pob 49.4 %; BRA cuota Pob 247.5 %; CHL cuota Pob 18.4 %; COL cuota Pob 85.6 %; CRI cuota Pob 38.2 %; DOM cuota Pob 78.0 %; ECU cuota Pob 67.0 %; GUY cuota Pob 15.9 %; PAN cuota Pob 51.5 %,9,apoyada
+H3,L-M rechaza para el LCF con c_iZ,"CRI: Y^R zona Z3, c = 8.650, t(xmin) -13.939, t(xmax) +2.797, rechaza False",1,apoyada (caso unico; no es un resultado de panel)
+H4,s^LCF(x_max) > 0,poblacion mayor contribucion: 4 (ARG (Pob) COL (Pob) CRI (Pob) ECU (Pob)); otro: 4 (CHL (EF) DOM (BC) GUY (EF) HTI (EF)),8,mixta

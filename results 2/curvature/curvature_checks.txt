@@ -1,0 +1,7 @@
+Checks of s08c_curvature_decomposition.py
+V0 identidad (1) ln LCF^p = ln BC^tot - ln Pob - ln EF^pc, 1961-2023: max|err| 0.00e+00
+V1 LCF con M = M^LCF_i frente a A_pais.csv: max|dif| 0.00e+00
+V2 (V-CD con los datos) suma exacta de b1, b2, s(x_min) y s(x_max), 21 paises: max|err| 4.99e-12
+V3 M^LCF_i usado en las cuatro ecuaciones (max|M - M^LCF_i|): 0
+V5 curva propia de ln BC^tot frente a comp_pais.csv (paso 6): max|dif| 0.00e+00
+Version de consumo, 12 economias: suma exacta max|err| 9.81e-13; max|M - M^LCFc_i| 0

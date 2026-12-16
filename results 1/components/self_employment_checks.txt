@@ -1,0 +1,2 @@
+Log of s08g_self_employment.py
+B: 10 economias (BOL BRB CHL COL CRI DOM ECU PAN TTO URY), 1992-2023 (T = 32), t_0,95(26) = 1.705618; m de las tablas de Wagner: BOL 3, BRB 2, CHL 3, COL 3, CRI 3, DOM 2, ECU 3, PAN 3, TTO 2, URY 3
