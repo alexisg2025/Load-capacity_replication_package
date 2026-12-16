@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the article and the package."
+title: "What can the load capacity factor show about growth and sustainability? Replication package"
+version: "1.1"
+type: dataset
+authors:
+  - family-names: "Gaona Albito"
+    given-names: "Alexis Polibio"
+    orcid: "https://orcid.org/0000-0003-0223-7709"
+    affiliation: "Universidad Técnica Particular de Loja; Universidad Complutense de Madrid"
+  - family-names: "Mena Trelles"
+    given-names: "Jimmy Bladimir"
+    affiliation: "Universidad Estatal Amazónica"
+license: [MIT, CC-BY-SA-4.0]
+date-released: 2026-12-16
+keywords: [load capacity factor, ecological footprint, biocapacity, absolute decoupling, turning point, cointegrating polynomial regression, Andean Community]
+preferred-citation:
+  type: article
+  title: "What can the load capacity factor show about growth and sustainability? A decomposition and a turning-point audit for Latin America and the Caribbean"
+  authors:
+    - family-names: "Gaona Albito"
+      given-names: "Alexis Polibio"
+    - family-names: "Mena Trelles"
+      given-names: "Jimmy Bladimir"
+  year: 2026
+  notes: "Manuscript submitted for publication."
