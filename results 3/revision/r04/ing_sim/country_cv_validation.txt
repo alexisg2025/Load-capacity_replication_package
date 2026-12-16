@@ -1,0 +1,6 @@
+(i)+(ii) Conjunto E regenerado frente a zone_evaluation.csv de zone design: 2394 filas comparadas; 0 distintas -> OK
+(iii) SHA-256 de insumos y scripts:
+  0e995777970ff803d0373b2499e6804fcbe7f3275c5aafe4606664dc98c186d5  calibration.json
+  3f70dd9ae39deefe123a7d076b282c5b240d89b1c3a776870fffac001cdfff3e  zone_map.json
+  2be260cb47645d434f6b22f31f4821ec0c1e6c2cd73914f1b8c0dcb6c157a303  zone_evaluation.csv
+  f1f955bbf575204e06fdf5ad3a9b2cf45842442f7e5ba6aaf156b3b02a361a4c  grid_country_cv.json

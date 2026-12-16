@@ -1,0 +1,22 @@
+A vs r01_coefficients: 21 economies, 42 comparisons, all identical
+S-D1 vs r01_deterministics: 21 economies, 126 comparisons, all identical
+S-V4 vs r01_deterministics: 21 economies, 126 comparisons, all identical
+Y^R = ln BC - ln f vs r01_yr_curve.csv: 21 economies, 126 comparisons, all identical
+A-c, consumption, 2026 edition vs r01_consumption.csv: 12 economies, 72 comparisons, all identical
+F-ING vs r04_ing_curves: 21 economies, 126 comparisons, all identical
+JAM/SLV/VEN vs r01_extra_slopes: 4 economies, 20 comparisons, all identical
+production, 2025 edition vs r03_E3_E5_curves: 21 economies, 126 comparisons, all identical
+consumption, 2025 edition vs r03_E3_E5_curves: 21 economies, 126 comparisons, all identical
+1961-2022 e26 vs r03_E3_window_1961_2022: 21 economies, 126 comparisons, all identical
+1961-2022 e25 vs r03_E3_window_1961_2022: 21 economies, 126 comparisons, all identical
+ln_energy_pc vs r05/r05d: 21 economies, 147 comparisons, all identical
+urban_logit vs r05/r05d: 21 economies, 147 comparisons, all identical
+urban_level vs r05/r05d: 21 economies, 147 comparisons, all identical
+cities_logit vs r05/r05d: 21 economies, 147 comparisons, all identical
+cities_level vs r05/r05d: 21 economies, 147 comparisons, all identical
+citytown_logit vs r05/r05d: 21 economies, 147 comparisons, all identical
+citytown_level vs r05/r05d: 21 economies, 147 comparisons, all identical
+city_density_ln vs r05/r05d: 21 economies, 147 comparisons, all identical
+S-R1 vs TA1_pais: 1 economies, 4 comparisons, all identical
+t2 vs t2_aplicacion: 21 economies, 105 comparisons, all identical
+r06_curve_details.csv: 395 rows, 21 variants

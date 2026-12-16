@@ -1,0 +1,5 @@
+Checks of s09d_sensitivity_2.py; extracto I 15649e037ef1c979d423ebcbe4d24894d04ada719675a994465f2a0a107c0027; extracto II 13cb36d579ff305519d2c96d2a9d31f5be134297e0716bc8f81ef7702d5a62ca
+Extractos I y II: ln_y_ppa2021, v2x_pubcorr y ln_lcf_p identicos en 1960-2023 (21 economias)
+V-c fm_c10 frente a fm_unit (q = 2, 3; c y ct) y frente a fm_c9 (dos controles con indicadores distintos; serie sintetica, semilla 20261116): 147 casos, max|dif| 0.00e+00
+Cubica: diferencia maxima de las pendientes en los extremos entre la version centrada y sin centrar : 3.55e-08
+V-g S-I, z_v2x_pubcorr en BRB, DOM y TTO (sin correccion del control) frente a A: max|dif| 9.59e-13 (b1, b2 y gamma reescalado por la desviacion tipica)

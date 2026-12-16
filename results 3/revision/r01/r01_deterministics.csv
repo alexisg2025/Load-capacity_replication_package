@@ -1,0 +1,43 @@
+spec,iso3,shape_A,shape_spec,b2_A,b2_spec,sign_change,t_xmin,t_xmax,rejects_1645,c_iZ_of_A,rejects_ciZ_of_A
+S-D1,ARG,"U, vertex inside","convex, vertex outside",0.7637,0.5739,False,-2.234364938855044,-1.0630816366810285,False,5.482496322268861,False
+S-D1,BOL,"convex, vertex outside","convex, vertex outside",0.0079,0.6723,False,-8.195327183874767,-4.021176524891447,False,9.82099750334315,False
+S-D1,BRA,"convex, vertex outside","concave, vertex outside",0.0920,-0.2889,True,-7.541438812442802,-12.084194237287585,False,7.986940612439864,False
+S-D1,BRB,"concave, vertex outside","concave, vertex outside",-0.6853,-0.9813,False,-0.7058311574868817,-7.93396303445905,False,5.791243393183757,False
+S-D1,CHL,"U, vertex inside","U, vertex inside",0.6863,0.8407,False,-21.95408608445814,2.622133670448289,True,8.544655638692253,False
+S-D1,COL,"U, vertex inside","convex, vertex outside",0.4135,0.4124,False,-28.96012149795564,-3.040153958005837,False,8.868141589998007,False
+S-D1,CRI,"U, vertex inside","U, vertex inside",0.9487,0.9507,False,-16.45388877526273,2.5583010357206257,True,8.65017619609999,False
+S-D1,DOM,"U, vertex inside","convex, vertex outside",0.2418,0.2557,False,-7.268610911570811,-0.5889335168041517,False,7.52410944137111,False
+S-D1,ECU,"U, vertex inside","convex, vertex outside",0.7541,0.6209,False,-6.817897499983298,-4.450020839574279,False,7.606234950057963,False
+S-D1,GTM,"convex, vertex outside","concave, vertex outside",0.1398,-1.1252,True,-2.273566731273176,-5.7398233121986255,False,9.289831505656963,False
+S-D1,GUY,"U, vertex inside","U, vertex inside",0.1911,0.2340,False,-12.197925224725573,2.014405461432579,True,7.040201093026296,False
+S-D1,HND,concave,"concave, vertex outside",-0.0377,-0.0289,False,-1.1427142567833104,-3.922660185332342,False,8.556177565997858,False
+S-D1,HTI,"U, vertex inside",concave,0.1729,-1.4707,True,2.4650285475374965,-0.8391183758537178,False,6.678089358309894,False
+S-D1,MEX,"concave, vertex outside","concave, vertex outside",-0.1229,-0.4311,False,-5.788481385272125,-10.992665816403843,False,7.300519012477304,False
+S-D1,NIC,concave,"U, vertex inside",-0.1346,2.3302,True,-2.415194077902409,0.06002501240567055,False,5.327096563777573,False
+S-D1,PAN,"convex, vertex outside","convex, vertex outside",0.2470,0.4540,False,-17.715668450595267,-1.8502897614001568,False,8.079502158718586,False
+S-D1,PER,"concave, vertex outside","concave, vertex outside",-0.1167,-0.4634,False,-0.18125584651130822,-1.8763002102706594,False,7.330083674593259,False
+S-D1,PRY,"concave, vertex outside","concave, vertex outside",-0.1785,-0.3707,False,-4.9252194077480995,-8.339803628801818,False,8.554627387982679,False
+S-D1,SUR,"concave, vertex outside",concave,-1.5020,-2.9785,False,0.03351255583534975,-8.08945817823329,False,5.687025594693396,False
+S-D1,TTO,"convex, vertex outside","convex, vertex outside",0.0765,0.7034,False,-4.059587374422516,-1.097810822312454,False,6.358223975201475,False
+S-D1,URY,"concave, vertex outside","convex, vertex outside",-0.1024,0.0408,True,-4.797174322469933,-3.8943920213247,False,7.02500439506038,False
+S-V4,ARG,"U, vertex inside","U, vertex inside",0.7637,0.7880,False,-5.055249097536907,2.055735546923582,True,5.482496322268861,False
+S-V4,BOL,"convex, vertex outside","concave, vertex outside",0.0079,-0.0103,True,-1.602052324259339,-2.804373832616721,False,9.82099750334315,False
+S-V4,BRA,"convex, vertex outside","convex, vertex outside",0.0920,0.0994,False,-15.97678710970466,-3.937375432598085,False,7.986940612439864,False
+S-V4,BRB,"concave, vertex outside","concave, vertex outside",-0.6853,-0.4453,False,-1.5165486711335243,-3.8764057955126057,False,5.791243393183757,False
+S-V4,CHL,"U, vertex inside","U, vertex inside",0.6863,0.5311,False,-3.3968472626124044,7.908145065740106,True,8.544655638692253,False
+S-V4,COL,"U, vertex inside","U, vertex inside",0.4135,0.5161,False,-10.425249493246424,2.442161786381718,True,8.868141589998007,False
+S-V4,CRI,"U, vertex inside","U, vertex inside",0.9487,0.9856,False,-21.513858249346676,12.72327146091366,True,8.65017619609999,True
+S-V4,DOM,"U, vertex inside","U, vertex inside",0.2418,0.2441,False,-2.2898621019447116,2.5718359412710243,True,7.52410944137111,False
+S-V4,ECU,"U, vertex inside","convex, vertex outside",0.7541,0.6943,False,-8.561203062959102,-0.2661873809733388,False,7.606234950057963,False
+S-V4,GTM,"convex, vertex outside","concave, vertex outside",0.1398,-0.0785,True,-2.099622519035009,-1.9225512222593404,False,9.289831505656963,False
+S-V4,GUY,"U, vertex inside","convex, vertex outside",0.1911,0.5163,False,-6.5486657236532055,-0.013505291361260717,False,7.040201093026296,False
+S-V4,HND,concave,concave,-0.0377,-0.0442,False,3.125827956625522,-6.816750823419021,False,8.556177565997858,False
+S-V4,HTI,"U, vertex inside","U, vertex inside",0.1729,0.0735,False,-0.27756196328337773,0.2896670242694025,False,6.678089358309894,False
+S-V4,MEX,"concave, vertex outside","convex, vertex outside",-0.1229,0.2336,True,-8.342796514645425,-2.9017383086073574,False,7.300519012477304,False
+S-V4,NIC,concave,concave,-0.1346,-0.1847,False,0.4838174305522143,-1.2315400281933182,False,5.327096563777573,False
+S-V4,PAN,"convex, vertex outside","convex, vertex outside",0.2470,0.2445,False,-4.004784613975581,-0.5485142530801103,False,8.079502158718586,False
+S-V4,PER,"concave, vertex outside",concave,-0.1167,-0.2304,False,0.0038436910864091123,-2.227452650010304,False,7.330083674593259,False
+S-V4,PRY,"concave, vertex outside","convex, vertex outside",-0.1785,0.1263,True,-2.696280802292807,-0.5960302157642148,False,8.554627387982679,False
+S-V4,SUR,"concave, vertex outside","convex, vertex outside",-1.5020,0.8283,True,-3.3822472773630943,-0.7158233376220166,False,5.687025594693396,False
+S-V4,TTO,"convex, vertex outside","convex, vertex outside",0.0765,0.1484,False,-1.7960562487151241,-1.2845239851729278,False,6.358223975201475,False
+S-V4,URY,"concave, vertex outside","concave, vertex outside",-0.1024,-0.0300,False,-1.6019641973688579,-3.5527902893696734,False,7.02500439506038,False

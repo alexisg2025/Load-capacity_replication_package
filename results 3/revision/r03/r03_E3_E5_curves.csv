@@ -1,0 +1,43 @@
+comparison,iso3,shape_e25,b2_e25,t_xmin_e25,t_xmax_e25,zone_e25,c_iZ_e25,rejects_ciZ_e25,rejects_1645_e25,C_T_rejects_e25,turning_point_e25,shape_e26,b2_e26,t_xmin_e26,t_xmax_e26,rejects_ciZ_e26,rejects_1645_e26,conserves
+production: 2025 vs 2026,ARG,"U, vertex inside",0.7425,-3.58,1.45,3,5.482496322268861,False,False,True,24919.90006096431,"U, vertex inside",0.7637,-3.52,1.53,False,False,True
+production: 2025 vs 2026,BOL,"convex, vertex outside",0.0423,-2.53,-3.22,2,9.82099750334315,False,False,False,992147.5616664421,"convex, vertex outside",0.0079,-2.15,-3.17,False,False,True
+production: 2025 vs 2026,BRA,"convex, vertex outside",0.1014,-17.50,-4.37,3,7.986940612439864,False,False,False,134455.46873267263,"convex, vertex outside",0.0920,-16.83,-4.46,False,False,True
+production: 2025 vs 2026,BRB,"concave, vertex outside",-0.9899,-0.13,-4.03,3,5.791243393183757,False,False,False,8435.820291188471,"concave, vertex outside",-0.6853,-1.08,-5.23,False,False,True
+production: 2025 vs 2026,CHL,"U, vertex inside",0.5444,-6.08,4.75,3,7.884217174591289,False,True,False,17808.97055528682,"U, vertex inside",0.6863,-6.02,5.69,False,True,True
+production: 2025 vs 2026,COL,"U, vertex inside",0.4017,-5.55,0.33,3,8.868141589998007,False,False,False,17267.566374330472,"U, vertex inside",0.4135,-5.69,0.68,False,False,True
+production: 2025 vs 2026,CRI,"U, vertex inside",0.9526,-18.06,12.57,3,8.65017619609999,True,True,True,14905.041811539582,"U, vertex inside",0.9487,-18.65,12.77,True,True,True
+production: 2025 vs 2026,DOM,"U, vertex inside",0.2038,-2.16,2.46,2,7.52410944137111,False,True,False,8694.74926172107,"U, vertex inside",0.2418,-2.50,2.89,False,True,True
+production: 2025 vs 2026,ECU,"U, vertex inside",0.7647,-6.96,0.38,3,7.606234950057963,False,False,False,13620.638683069024,"U, vertex inside",0.7541,-7.15,0.30,False,False,True
+production: 2025 vs 2026,GTM,"convex, vertex outside",0.1275,-2.75,-1.35,2,9.289831505656963,False,False,False,56315.084882344905,"convex, vertex outside",0.1398,-2.97,-1.41,False,False,True
+production: 2025 vs 2026,GUY,"U, vertex inside",0.1701,-5.78,1.32,3,7.040201093026296,False,False,False,33805.03242406685,"U, vertex inside",0.1911,-5.75,1.37,False,False,True
+production: 2025 vs 2026,HND,concave,-0.0349,1.70,-5.03,3,8.556177565997858,False,False,False,1011.443914140646,concave,-0.0377,2.20,-5.39,False,False,True
+production: 2025 vs 2026,HTI,"convex, vertex outside",0.1123,0.00,0.82,3,6.678089358309894,False,False,False,2909.9954765797524,"U, vertex inside",0.1729,-0.70,0.64,False,False,False
+production: 2025 vs 2026,MEX,"concave, vertex outside",-0.0744,-6.57,-4.49,3,7.300519012477304,False,False,True,5.388097044046711,"concave, vertex outside",-0.1229,-6.45,-4.75,False,False,True
+production: 2025 vs 2026,NIC,concave,-0.1418,0.49,-0.76,3,5.327096563777573,False,False,True,5495.831357104032,concave,-0.1346,0.39,-0.69,False,False,True
+production: 2025 vs 2026,PAN,"convex, vertex outside",0.2411,-4.36,-0.28,3,8.079502158718586,False,False,False,38328.19673400361,"convex, vertex outside",0.2470,-4.38,-0.21,False,False,True
+production: 2025 vs 2026,PER,"concave, vertex outside",-0.0783,-0.78,-1.56,2,7.330083674593259,False,False,False,2473.776307131145,"concave, vertex outside",-0.1167,-0.42,-1.63,False,False,True
+production: 2025 vs 2026,PRY,"concave, vertex outside",-0.1904,-4.39,-4.50,3,8.554627387982679,False,False,True,394.01345467097826,"concave, vertex outside",-0.1785,-4.15,-4.19,False,False,True
+production: 2025 vs 2026,SUR,"concave, vertex outside",-1.5254,-0.57,-3.66,1,5.687025594693396,False,False,False,9201.892057889978,"concave, vertex outside",-1.5020,-0.61,-3.75,False,False,True
+production: 2025 vs 2026,TTO,"convex, vertex outside",0.0804,-1.60,-1.67,3,6.358223975201475,False,False,False,1320625.6981167095,"convex, vertex outside",0.0765,-1.70,-1.80,False,False,True
+production: 2025 vs 2026,URY,"concave, vertex outside",-0.0493,-1.40,-3.50,3,7.02500439506038,False,False,False,851.7938726538773,"concave, vertex outside",-0.1024,-0.95,-3.85,False,False,True
+consumption: 2025 (21) vs 2026 (12),ARG,"U, vertex inside",1.3569,-4.21,1.25,2,7.752271506045086,False,False,False,25835.590466478807,"U, vertex inside",1.4171,-4.83,1.39,False,False,True
+consumption: 2025 (21) vs 2026 (12),BOL,"concave, vertex outside",-0.0852,-2.15,-4.57,1,7.610564779364906,False,False,False,443.50078176128744,"concave, vertex outside",-0.0725,-1.98,-4.07,False,False,True
+consumption: 2025 (21) vs 2026 (12),BRA,"convex, vertex outside",0.0843,-14.99,-4.65,2,9.78296497617736,False,False,False,936285.7185390452,"convex, vertex outside",0.0578,-15.69,-5.35,False,False,True
+consumption: 2025 (21) vs 2026 (12),BRB,"concave, vertex outside",-0.2075,-4.70,-6.66,2,7.03746711285923,False,False,False,1859.7533874137634,"concave, vertex outside",-0.1830,-5.07,-6.37,False,False,True
+consumption: 2025 (21) vs 2026 (12),CHL,"convex, vertex outside",0.1693,-3.19,-0.95,2,8.544655638692253,False,False,False,43039.30857510361,"U, vertex inside",0.3199,-4.68,0.50,False,False,False
+consumption: 2025 (21) vs 2026 (12),COL,"convex, vertex outside",0.2488,-6.85,-1.88,3,8.868141589998007,False,False,False,28544.114452801434,"convex, vertex outside",0.2464,-7.12,-2.13,False,False,True
+consumption: 2025 (21) vs 2026 (12),CRI,"U, vertex inside",0.5752,-4.52,2.87,3,8.65017619609999,False,True,False,15376.605540154136,"U, vertex inside",0.5733,-5.51,2.83,False,True,True
+consumption: 2025 (21) vs 2026 (12),DOM,"convex, vertex outside",0.0367,-0.37,-0.02,1,3.3648889704348623,False,False,False,25235.514655972685,"U, vertex inside",0.1563,-1.50,0.45,False,False,False
+consumption: 2025 (21) vs 2026 (12),ECU,"U, vertex inside",1.1387,-7.58,1.24,3,7.606234950057963,False,False,False,12502.423728190717,,,,,,,
+consumption: 2025 (21) vs 2026 (12),GTM,"concave, vertex outside",-0.4350,-0.72,-2.78,2,9.289831505656963,False,False,False,4280.464375397482,,,,,,,
+consumption: 2025 (21) vs 2026 (12),GUY,"U, vertex inside",0.4286,-5.33,2.26,3,7.040201093026296,False,True,False,26737.483486112287,,,,,,,
+consumption: 2025 (21) vs 2026 (12),HND,concave,-0.0772,2.69,-12.05,2,9.011422912722367,False,False,False,820.9525251627036,,,,,,,
+consumption: 2025 (21) vs 2026 (12),HTI,concave,-0.3509,1.06,-0.45,3,6.678089358309894,False,False,False,4359.783344143742,"U, vertex inside",0.3510,-0.40,0.94,False,False,False
+consumption: 2025 (21) vs 2026 (12),MEX,"concave, vertex outside",-0.4417,-4.63,-5.04,3,7.300519012477304,False,False,False,2886.6173481720643,"concave, vertex outside",-0.4263,-4.80,-5.16,False,False,True
+consumption: 2025 (21) vs 2026 (12),NIC,concave,-0.1501,0.48,-0.58,3,5.327096563777573,False,False,False,5798.6344833353605,,,,,,,
+consumption: 2025 (21) vs 2026 (12),PAN,"convex, vertex outside",0.2728,-5.77,-1.76,2,8.374205613113663,False,False,False,51456.332725997716,,,,,,,
+consumption: 2025 (21) vs 2026 (12),PER,"concave, vertex outside",-0.1113,-1.00,-2.13,2,7.330083674593259,False,False,False,2732.826005875944,"concave, vertex outside",-0.1443,-0.72,-2.25,False,False,True
+consumption: 2025 (21) vs 2026 (12),PRY,"convex, vertex outside",0.3272,-4.50,-0.98,3,8.554627387982679,False,False,True,33311.02846998274,"convex, vertex outside",0.2666,-4.86,-1.49,False,False,True
+consumption: 2025 (21) vs 2026 (12),SUR,concave,-6.9616,1.23,-4.62,2,7.453143043291376,False,False,False,12414.847727327844,,,,,,,
+consumption: 2025 (21) vs 2026 (12),TTO,"U, vertex inside",1.0425,-2.79,0.65,3,6.358223975201475,False,False,False,30664.608693234426,,,,,,,
+consumption: 2025 (21) vs 2026 (12),URY,"U, vertex inside",2.3778,-4.50,9.04,3,7.02500439506038,False,True,False,17688.799953714948,,,,,,,

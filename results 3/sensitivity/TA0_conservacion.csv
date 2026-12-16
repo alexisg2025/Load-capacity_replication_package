@@ -1,0 +1,13 @@
+especificacion,T,economias,conservan_lectura_A,misma_forma,mismo_signo_b2,nucleo_contraste_comparador_que_no_conservan,lm_rechaza_c_principal,lm_rechaza_ciZ_A_ref,C3b_sustentada,C3b_no_concluyente,C3b_no_sustentada
+S-V1,34,21,6,7,14,CHL COL ECU PER,GTM NIC,,0,17,4
+S-V2,33,21,7,8,14,CHL COL ECU PER,GTM NIC,,0,15,6
+S-V3,65,21,18,19,21,,CHL CRI DOM GUY,CRI,0,15,6
+S-R1,63,1,1,1,1,,,,0,0,0
+S-C1,63,21,19,19,20,,CHL CRI DOM,CRI,1,14,6
+S-C2,63,21,18,19,20,,ARG CHL CRI DOM,CRI,0,12,9
+R-Y1,63,21,16,16,19,BOL ECU,CHL CRI DOM PRY,CRI,0,15,6
+R-Y2,62,19,12,12,13,BOL ECU MEX,CHL CRI DOM PRY,CRI,0,12,7
+R-Y3,63,21,10,11,13,BOL COL ECU MEX,BRB CHL COL CRI DOM,,1,14,6
+R-Y3b,44,21,7,7,11,BOL CHL COL ECU PER,BRB CRI DOM NIC,,0,20,1
+S-K1,63,21,17,19,20,BOL COL,ARG CHL COL CRI DOM,CRI,0,12,9
+S-K2,63,21,19,20,20,,CHL CRI DOM GUY,CRI,1,13,7

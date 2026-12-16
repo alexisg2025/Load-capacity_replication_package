@@ -1,0 +1,8 @@
+Checks of s09c_sensitivity_1.py; extracto SHA-256 15649e037ef1c979d423ebcbe4d24894d04ada719675a994465f2a0a107c0027
+V-a A reestimada frente a A_pais.csv (21 paises; b1, b2, gamma y covarianzas): max|dif| 0.00e+00; M distinto en: ninguno
+V-a bloques de A frente a A_bloques.csv (8 bloques; b1, b2 y covarianza robusta): max|dif| 0.00e+00
+V-b S-V4 y S-D1 reestimadas frente a sens_pais.csv (42 ecuaciones; coeficientes, covarianzas, C_T y P_u): max|dif| 0.00e+00
+V-e S-M1: 11 economias (ARG BOL BRA CHL COL ECU GUY PER PRY SUR URY); estimaciones por pais = A (mismos objetos); solo cambian los bloques y la covarianza robusta
+V-e S-M2: 13 economias (ARG BOL BRA BRB CHL COL CRI DOM ECU HTI MEX PER PRY); estimaciones por pais = A (mismos objetos); solo cambian los bloques y la covarianza robusta
+V-d escalon de ECU: columna r_ecu_escalon (1961-2023) = det_matrix(63, 'ct', (39,)) [primer anio con 1: 2000]: True
+V-f S-R2: FM-OLS de calibracion de knorre_path frente a fm_unit en 1961-1990 (42 casos; BRB sin control: max|dif| 0.00e+00; valores criticos de break_detector_fs.csv (rho = 0,9, ventana 0,1): 60274.09 (k = 2) y 31281.26 (k = 1)

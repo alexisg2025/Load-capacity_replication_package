@@ -1,0 +1,22 @@
+iso3,regla,forma_A,forma_RY1,forma_RY2,minimo_dentro_A,minimo_dentro_RY1,minimo_dentro_RY2,robusto_binario,robusto_tres_categorias,lectura
+ARG,descriptiva,U con giro dentro,U con giro dentro,U con giro dentro,True,True,True,True,True,
+BOL,"nota, 2.3",P-1,sin minimo,sin minimo,False,False,False,True,False,giro robusto a la fuente del ingreso
+BRA,descriptiva,P-1,P-1,P-1,False,False,False,True,True,
+BRB,descriptiva,sin minimo,sin minimo,sin minimo,False,False,False,True,True,
+CHL,descriptiva,U con giro dentro,U con giro dentro,U con giro dentro,True,True,True,True,True,
+COL,descriptiva,U con giro dentro,U con giro dentro,U con giro dentro,True,True,True,True,True,
+CRI,descriptiva,U con giro dentro,U con giro dentro,U con giro dentro,True,True,True,True,True,
+DOM,descriptiva,U con giro dentro,U con giro dentro,U con giro dentro,True,True,True,True,True,
+ECU,"nota, 2.3",U con giro dentro,P-1,P-1,True,False,False,False,False,ubicacion dependiente de la fuente del ingreso
+GTM,descriptiva,P-1,P-1,sin minimo,False,False,False,True,False,
+GUY,descriptiva,U con giro dentro,P-1,no disponible,True,False,,False,False,
+HND,extension declarada,sin minimo,sin minimo,sin minimo,False,False,False,True,True,giro robusto a la fuente del ingreso
+HTI,descriptiva,U con giro dentro,P-1,U con giro dentro,True,False,True,False,False,
+MEX,descriptiva,sin minimo,sin minimo,P-1,False,False,False,True,False,
+NIC,descriptiva,sin minimo,sin minimo,U con giro dentro,False,False,True,False,False,
+PAN,descriptiva,P-1,P-1,P-1,False,False,False,True,True,
+PER,descriptiva,sin minimo,sin minimo,sin minimo,False,False,False,True,True,
+PRY,descriptiva,sin minimo,U con giro dentro,U con giro dentro,False,True,True,False,False,
+SUR,descriptiva,sin minimo,sin minimo,no disponible,False,False,,False,False,
+TTO,descriptiva,P-1,P-1,sin minimo,False,False,False,True,False,
+URY,descriptiva,sin minimo,sin minimo,sin minimo,False,False,False,True,True,

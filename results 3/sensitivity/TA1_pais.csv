@@ -1,0 +1,255 @@
+especificacion,iso3,T,forma,b1,b2,ln_y_giro,t_s_xmin,t_s_xmax,c_principal,lm_rechaza_c_principal,lm_rechaza_1645,fieller,C3b,lm_rechaza_ciZ_A_ref
+A,ARG,63,U con giro dentro,-15.450122,0.763731,10.114894,-3.52,1.53,c_iZ,False,False,bounded,,
+A,BOL,63,P-1,-0.524925,0.007899,33.228305,-2.15,-3.17,c_iZ,False,False,two_rays,,
+A,BRA,63,P-1,-2.232897,0.091972,12.139057,-16.83,-4.46,c_iZ,False,False,bounded,,
+A,BRB,63,sin minimo,12.134448,-0.685326,8.853046,-1.08,-5.23,c_iZ,False,False,bounded,,
+A,CHL,63,U con giro dentro,-13.346264,0.686347,9.722675,-6.02,5.69,c_iZ,False,True,bounded,,
+A,COL,63,U con giro dentro,-8.018953,0.413488,9.696708,-5.69,0.68,c_iZ,False,False,bounded,,
+A,CRI,63,U con giro dentro,-18.243065,0.948663,9.615141,-18.65,12.77,c_iZ,True,True,bounded,,
+A,DOM,63,U con giro dentro,-4.382309,0.241779,9.062644,-2.50,2.89,c_iZ,False,True,bounded,,
+A,ECU,63,U con giro dentro,-14.374716,0.754126,9.530706,-7.15,0.30,c_iZ,False,False,bounded,,
+A,GTM,63,P-1,-3.018537,0.139802,10.795779,-2.97,-1.41,c_iZ,False,False,two_rays,,
+A,GUY,63,U con giro dentro,-3.979701,0.191062,10.414690,-5.75,1.37,c_iZ,False,False,bounded,,
+A,HND,63,sin minimo,0.530267,-0.037732,7.026681,2.20,-5.39,c_iZ,False,False,bounded,,
+A,HTI,63,U con giro dentro,-2.862688,0.172935,8.276775,-0.70,0.64,c_iZ,False,False,real_line,,
+A,MEX,63,sin minimo,1.187099,-0.122865,4.830913,-6.45,-4.75,c_iZ,False,False,two_rays,,
+A,NIC,63,sin minimo,2.311157,-0.134641,8.582683,0.39,-0.69,c_iZ,False,False,real_line,,
+A,PAN,63,P-1,-5.204091,0.246978,10.535551,-4.38,-0.21,c_iZ,False,False,bounded,,
+A,PER,63,sin minimo,1.961627,-0.116737,8.401899,-0.42,-1.63,c_iZ,False,False,two_rays,,
+A,PRY,63,sin minimo,2.101886,-0.178501,5.887616,-4.15,-4.19,c_iZ,False,False,two_rays,,
+A,SUR,63,sin minimo,27.400180,-1.502010,9.121170,-0.61,-3.75,c_iZ,False,False,bounded,,
+A,TTO,63,P-1,-2.195810,0.076548,14.342783,-1.70,-1.80,c_iZ,False,False,two_rays,,
+A,URY,63,sin minimo,1.734334,-0.102397,8.468689,-0.95,-3.85,c_iZ,False,False,two_rays,,
+S-V1,ARG,34,P-1,-2.244474,0.096328,11.650194,-1.81,-1.51,"t_0,95(29)",False,False,two_rays,no sustentada,False
+S-V1,BOL,34,P-1,-12.500217,0.660612,9.461092,-6.12,-1.07,"t_0,95(29)",False,False,bounded,no concluyente,False
+S-V1,BRA,34,sin minimo,12.880437,-0.684067,9.414603,-0.00,-3.95,"t_0,95(29)",False,False,two_rays,no sustentada,False
+S-V1,BRB,34,P-1,-45.444529,2.230141,10.188714,-2.43,-0.65,"t_0,95(29)",False,False,two_rays,no concluyente,False
+S-V1,CHL,34,P-1,-1.617852,0.053423,15.141777,-4.95,-1.66,"t_0,95(29)",False,False,two_rays,no concluyente,False
+S-V1,COL,34,sin minimo,6.845824,-0.342508,9.993684,1.92,0.39,"t_0,95(29)",False,False,two_rays,no concluyente,False
+S-V1,CRI,34,P-1,-10.790743,0.522946,10.317259,-4.22,-0.57,"t_0,95(29)",False,False,bounded,no concluyente,False
+S-V1,DOM,34,U con giro dentro,-13.225091,0.681287,9.705956,-2.40,1.01,"t_0,95(29)",False,False,bounded,no concluyente,False
+S-V1,ECU,34,P-1,-36.537432,1.886116,9.685892,-5.45,-1.47,"t_0,95(29)",False,False,bounded,no concluyente,False
+S-V1,GTM,34,U con giro dentro,-67.486438,3.618408,9.325432,-6.11,2.17,"t_0,95(29)",True,True,bounded,no concluyente,False
+S-V1,GUY,34,P-1,-1.402127,0.063171,11.097810,-4.03,-1.14,"t_0,95(29)",False,False,bounded,no sustentada,False
+S-V1,HND,34,sin minimo,1.752739,-0.118062,7.422970,1.34,-3.40,"t_0,95(29)",False,False,bounded,no concluyente,False
+S-V1,HTI,34,U con giro dentro,-26.444022,1.627234,8.125451,-1.18,1.27,"t_0,95(29)",False,False,real_line,no concluyente,False
+S-V1,MEX,34,sin minimo,29.388151,-1.552014,9.467744,-1.61,-3.01,"t_0,95(29)",False,False,two_rays,no sustentada,False
+S-V1,NIC,34,U con giro dentro,-15.375739,0.885511,8.681841,-5.94,3.59,"t_0,95(29)",True,True,bounded,no concluyente,False
+S-V1,PAN,34,U con giro dentro,-7.813852,0.372551,10.486967,-3.42,0.00,"t_0,95(29)",False,False,bounded,no concluyente,False
+S-V1,PER,34,P-1,-6.768880,0.348143,9.721417,-5.07,-0.47,"t_0,95(29)",False,False,bounded,no concluyente,False
+S-V1,PRY,34,U con giro dentro,-21.082863,1.109064,9.504802,-3.19,1.14,"t_0,95(29)",False,False,bounded,no concluyente,False
+S-V1,SUR,34,P-1,-9.840600,0.518810,9.483825,0.37,0.98,"t_0,95(29)",False,False,two_rays,no concluyente,False
+S-V1,TTO,34,P-1,-4.574910,0.160937,14.213374,-8.29,-6.19,"t_0,95(29)",False,False,two_rays,no concluyente,False
+S-V1,URY,34,sin minimo,9.527657,-0.492708,9.668663,0.75,-5.19,"t_0,95(29)",False,False,bounded,no concluyente,False
+S-V2,ARG,33,P-1,-4.796898,0.222194,10.794371,-1.99,-1.11,"t_0,95(28)",False,False,two_rays,no sustentada,False
+S-V2,BOL,33,P-1,-14.270698,0.756828,9.427970,-6.48,-0.67,"t_0,95(28)",False,False,bounded,no concluyente,False
+S-V2,BRA,33,sin minimo,14.781965,-0.781606,9.456146,0.25,-4.11,"t_0,95(28)",False,False,bounded,no sustentada,False
+S-V2,BRB,33,U con giro dentro,-84.005866,4.180677,10.046920,-3.74,0.29,"t_0,95(28)",False,False,bounded,no concluyente,False
+S-V2,CHL,33,P-1,-1.053064,0.024637,21.371944,-4.35,-1.79,"t_0,95(28)",False,False,two_rays,no concluyente,False
+S-V2,COL,33,sin minimo,7.906302,-0.398374,9.923206,2.01,0.26,"t_0,95(28)",False,False,two_rays,no concluyente,False
+S-V2,CRI,33,P-1,-9.440649,0.448743,10.518999,-4.45,-1.21,"t_0,95(28)",False,False,bounded,no concluyente,False
+S-V2,DOM,33,U con giro dentro,-13.432170,0.683710,9.823001,-3.12,0.76,"t_0,95(28)",False,False,bounded,no sustentada,False
+S-V2,ECU,33,P-1,-38.023517,1.965347,9.673485,-5.43,-1.33,"t_0,95(28)",False,False,bounded,no concluyente,False
+S-V2,GTM,33,U con giro dentro,-66.811019,3.581970,9.326016,-5.73,2.11,"t_0,95(28)",True,True,bounded,no concluyente,False
+S-V2,GUY,33,P-1,-1.467837,0.066123,11.099334,-3.72,-1.05,"t_0,95(28)",False,False,bounded,no sustentada,False
+S-V2,HND,33,sin minimo,1.847208,-0.124048,7.445558,0.64,-2.86,"t_0,95(28)",False,False,bounded,no concluyente,False
+S-V2,HTI,33,U con giro dentro,-28.063648,1.728408,8.118351,-1.15,1.20,"t_0,95(28)",False,False,real_line,no concluyente,False
+S-V2,MEX,33,sin minimo,39.769587,-2.075455,9.580931,-1.19,-3.06,"t_0,95(28)",False,False,two_rays,no sustentada,False
+S-V2,NIC,33,U con giro dentro,-14.149521,0.811383,8.719384,-6.73,3.12,"t_0,95(28)",True,True,bounded,no concluyente,False
+S-V2,PAN,33,P-1,-6.316331,0.298689,10.573426,-2.22,-0.22,"t_0,95(28)",False,False,two_rays,no concluyente,False
+S-V2,PER,33,P-1,-6.895913,0.355697,9.693512,-4.96,-0.27,"t_0,95(28)",False,False,bounded,no concluyente,False
+S-V2,PRY,33,U con giro dentro,-22.211603,1.168495,9.504367,-3.31,1.12,"t_0,95(28)",False,False,bounded,no concluyente,False
+S-V2,SUR,33,P-1,-8.690625,0.462307,9.399193,0.44,0.96,"t_0,95(28)",False,False,two_rays,no concluyente,False
+S-V2,TTO,33,P-1,-6.259238,0.245868,12.728870,-8.89,-5.63,"t_0,95(28)",False,False,bounded,no concluyente,False
+S-V2,URY,33,sin minimo,11.351525,-0.583149,9.732961,1.19,-5.65,"t_0,95(28)",False,False,bounded,no sustentada,False
+S-V3,ARG,65,U con giro dentro,-15.237580,0.752801,10.120593,-3.26,1.35,"1,645",False,False,bounded,no sustentada,False
+S-V3,BOL,65,P-1,-1.768772,0.072570,12.186731,-3.28,-3.36,"1,645",False,False,two_rays,no concluyente,False
+S-V3,BRA,65,P-1,-2.972614,0.132628,11.206549,-16.97,-3.31,"1,645",False,False,bounded,no concluyente,False
+S-V3,BRB,65,sin minimo,11.501893,-0.653472,8.800595,-1.19,-4.81,"1,645",False,False,bounded,no concluyente,False
+S-V3,CHL,65,U con giro dentro,-14.642715,0.748762,9.777947,-6.73,5.57,"1,645",True,True,bounded,no concluyente,False
+S-V3,COL,65,U con giro dentro,-7.101802,0.362110,9.806142,-4.32,0.12,"1,645",False,False,bounded,no concluyente,False
+S-V3,CRI,65,U con giro dentro,-16.868538,0.870874,9.684833,-13.26,8.72,"1,645",True,True,bounded,no sustentada,True
+S-V3,DOM,65,U con giro dentro,-4.334864,0.239117,9.064312,-2.53,3.15,"1,645",True,True,bounded,no concluyente,False
+S-V3,ECU,65,U con giro dentro,-14.481303,0.758472,9.546371,-7.00,0.17,"1,645",False,False,bounded,no sustentada,False
+S-V3,GTM,65,U con giro dentro,-8.344262,0.443599,9.405188,-3.28,0.20,"1,645",False,False,bounded,no concluyente,False
+S-V3,GUY,65,U con giro dentro,-3.079528,0.143678,10.716761,-5.45,1.95,"1,645",True,True,bounded,no concluyente,False
+S-V3,HND,65,sin minimo,0.464638,-0.033529,6.928962,2.21,-5.38,"1,645",False,False,bounded,no concluyente,False
+S-V3,HTI,65,U con giro dentro,-5.533417,0.333237,8.302522,-1.59,1.13,"1,645",False,False,real_line,no concluyente,False
+S-V3,MEX,65,sin minimo,2.999850,-0.221908,6.759208,-5.93,-4.96,"1,645",False,False,two_rays,no sustentada,False
+S-V3,NIC,65,sin minimo,1.103216,-0.063532,8.682354,0.23,-0.26,"1,645",False,False,real_line,no sustentada,False
+S-V3,PAN,65,U con giro dentro,-5.390885,0.256625,10.503417,-4.65,0.13,"1,645",False,False,bounded,no concluyente,False
+S-V3,PER,65,sin minimo,2.000478,-0.118339,8.452326,-0.35,-1.49,"1,645",False,False,two_rays,no concluyente,False
+S-V3,PRY,65,sin minimo,1.242511,-0.132643,4.683674,-5.21,-4.30,"1,645",False,False,two_rays,no sustentada,False
+S-V3,SUR,65,sin minimo,29.128843,-1.591154,9.153368,-0.50,-3.84,"1,645",False,False,bounded,no concluyente,False
+S-V3,TTO,65,P-1,-2.687582,0.097158,13.831044,-1.83,-1.87,"1,645",False,False,two_rays,no concluyente,False
+S-V3,URY,65,sin minimo,1.967009,-0.114072,8.621763,-0.93,-4.20,"1,645",False,False,two_rays,no concluyente,False
+S-M3,VEN,54,U con giro dentro,-77.222394,4.640704,8.320116,-4.67,4.44,"1,645",True,True,bounded,no sustentada,
+S-M4,JAM,57,sin minimo,72.279745,-4.010799,9.010642,0.66,-1.70,"1,645",False,False,two_rays,no concluyente,
+S-M4,SLV,58,U con giro dentro,-31.829847,1.781519,8.933346,-8.41,7.57,"1,645",True,True,bounded,no concluyente,
+S-R1,ECU,63,U con giro dentro,-13.750465,0.723452,9.503373,-6.14,0.46,"1,645",False,False,bounded,no reportada,False
+S-C1,ARG,63,U con giro dentro,-16.009572,0.790256,10.129359,-3.73,1.44,"1,645",False,False,bounded,no sustentada,False
+S-C1,BOL,63,P-1,-3.315092,0.151089,10.970662,-3.75,-3.63,"1,645",False,False,two_rays,no concluyente,False
+S-C1,BRA,63,P-1,-2.028368,0.080870,12.540990,-15.81,-4.42,"1,645",False,False,bounded,no concluyente,False
+S-C1,BRB,63,sin minimo,12.134496,-0.685330,8.853025,-1.08,-5.23,"1,645",False,False,bounded,no concluyente,False
+S-C1,CHL,63,U con giro dentro,-12.197668,0.633817,9.622386,-4.61,5.77,"1,645",True,True,bounded,no concluyente,False
+S-C1,COL,63,U con giro dentro,-7.737378,0.403315,9.592228,-5.02,1.22,"1,645",False,False,bounded,no concluyente,False
+S-C1,CRI,63,U con giro dentro,-18.339094,0.953593,9.615786,-18.68,12.77,"1,645",True,True,bounded,no sustentada,True
+S-C1,DOM,63,U con giro dentro,-4.335124,0.240044,9.029836,-2.39,2.97,"1,645",True,True,bounded,no concluyente,False
+S-C1,ECU,63,U con giro dentro,-14.421129,0.760665,9.479285,-6.67,0.69,"1,645",False,False,bounded,no concluyente,False
+S-C1,GTM,63,P-1,-6.278625,0.331981,9.456310,-2.42,-0.07,"1,645",False,False,two_rays,no concluyente,False
+S-C1,GUY,63,U con giro dentro,-3.325124,0.159906,10.397104,-4.69,1.18,"1,645",False,False,bounded,no concluyente,False
+S-C1,HND,63,sin minimo,0.482409,-0.034991,6.893280,1.69,-5.23,"1,645",False,False,bounded,no concluyente,False
+S-C1,HTI,63,U con giro dentro,-2.435262,0.148243,8.213729,-0.43,0.62,"1,645",False,False,real_line,no concluyente,False
+S-C1,MEX,63,sin minimo,0.821173,-0.102897,3.990287,-6.44,-4.61,"1,645",False,False,two_rays,no sustentada,False
+S-C1,NIC,63,sin minimo,3.021039,-0.171406,8.812527,0.84,-0.51,"1,645",False,False,real_line,no sustentada,False
+S-C1,PAN,63,U con giro dentro,-4.691824,0.225004,10.426068,-3.67,0.24,"1,645",False,False,bounded,no concluyente,False
+S-C1,PER,63,sin minimo,2.780814,-0.161617,8.603088,-0.22,-1.88,"1,645",False,False,two_rays,no concluyente,False
+S-C1,PRY,63,U con giro dentro,-1.866953,0.099507,9.381050,-0.93,0.15,"1,645",False,False,real_line,no sustentada,False
+S-C1,SUR,63,sin minimo,1.491620,-0.117781,6.332162,-0.78,-0.90,"1,645",False,False,two_rays,no sustentada,False
+S-C1,TTO,63,P-1,-1.995128,0.066681,14.960170,-1.66,-1.83,"1,645",False,False,two_rays,sustentada,False
+S-C1,URY,63,sin minimo,2.356910,-0.129333,9.111775,-0.23,-2.86,"1,645",False,False,two_rays,no concluyente,False
+S-C2,ARG,63,U con giro dentro,-20.522262,1.012855,10.130898,-4.69,1.66,"1,645",True,True,bounded,no sustentada,False
+S-C2,BOL,63,P-1,-2.863739,0.128487,11.144079,-4.99,-3.81,"1,645",False,False,two_rays,no concluyente,False
+S-C2,BRA,63,P-1,-2.701292,0.120925,11.169259,-10.65,-2.33,"1,645",False,False,bounded,no sustentada,False
+S-C2,BRB,63,sin minimo,12.083695,-0.682526,8.852181,-1.07,-5.19,"1,645",False,False,bounded,no concluyente,False
+S-C2,CHL,63,U con giro dentro,-12.737263,0.654400,9.732010,-7.55,5.63,"1,645",True,True,bounded,no concluyente,False
+S-C2,COL,63,U con giro dentro,-8.174440,0.425724,9.600640,-7.77,1.56,"1,645",False,False,bounded,no sustentada,False
+S-C2,CRI,63,U con giro dentro,-17.400288,0.900175,9.664953,-14.01,9.80,"1,645",True,True,bounded,no sustentada,True
+S-C2,DOM,63,U con giro dentro,-4.411833,0.242154,9.109573,-2.79,2.91,"1,645",True,True,bounded,no concluyente,False
+S-C2,ECU,63,U con giro dentro,-14.700063,0.775260,9.480733,-8.40,0.69,"1,645",False,False,bounded,no concluyente,False
+S-C2,GTM,63,P-1,-3.994226,0.201281,9.922028,-2.55,-0.78,"1,645",False,False,two_rays,no concluyente,False
+S-C2,GUY,63,U con giro dentro,-1.855079,0.086311,10.746458,-2.72,0.07,"1,645",False,False,two_rays,no concluyente,False
+S-C2,HND,63,sin minimo,0.492719,-0.035686,6.903486,2.35,-6.10,"1,645",False,False,bounded,no concluyente,False
+S-C2,HTI,63,U con giro dentro,-3.568489,0.218362,8.171053,-0.50,1.02,"1,645",False,False,real_line,no concluyente,False
+S-C2,MEX,63,sin minimo,2.992639,-0.219874,6.805343,-4.07,-3.47,"1,645",False,False,two_rays,no sustentada,False
+S-C2,NIC,63,sin minimo,3.311946,-0.187465,8.833506,1.05,-0.54,"1,645",False,False,real_line,no sustentada,False
+S-C2,PAN,63,U con giro dentro,-4.286434,0.204824,10.463711,-3.91,0.09,"1,645",False,False,bounded,no concluyente,False
+S-C2,PER,63,sin minimo,4.133143,-0.235935,8.759086,0.07,-1.99,"1,645",False,False,two_rays,no concluyente,False
+S-C2,PRY,63,P-1,-2.796124,0.137795,10.145965,-3.11,-0.38,"1,645",False,False,two_rays,no sustentada,False
+S-C2,SUR,63,sin minimo,0.836942,-0.082986,5.042660,-0.81,-0.99,"1,645",False,False,two_rays,no sustentada,False
+S-C2,TTO,63,P-1,-5.332232,0.230355,11.573921,-2.03,-1.22,"1,645",False,False,two_rays,no sustentada,False
+S-C2,URY,63,sin minimo,1.841943,-0.101160,9.104122,-0.12,-1.39,"1,645",False,False,real_line,no concluyente,False
+R-Y1,ARG,63,U con giro dentro,-14.762405,0.734185,10.053598,-2.40,1.53,"1,645",False,False,bounded,no sustentada,False
+R-Y1,BOL,63,sin minimo,3.931776,-0.227890,8.626482,0.44,-2.01,"1,645",False,False,two_rays,no concluyente,False
+R-Y1,BRA,63,P-1,-1.615288,0.058676,13.764422,-13.56,-4.56,"1,645",False,False,two_rays,no concluyente,False
+R-Y1,BRB,63,sin minimo,8.481327,-0.549499,7.717333,-1.65,-3.23,"1,645",False,False,bounded,no sustentada,False
+R-Y1,CHL,63,U con giro dentro,-13.578067,0.709522,9.568463,-6.12,6.78,"1,645",True,True,bounded,no concluyente,False
+R-Y1,COL,63,U con giro dentro,-7.765317,0.401614,9.667643,-5.70,0.49,"1,645",False,False,bounded,no concluyente,False
+R-Y1,CRI,63,U con giro dentro,-17.708381,0.923072,9.592093,-19.75,12.98,"1,645",True,True,bounded,no sustentada,True
+R-Y1,DOM,63,U con giro dentro,-4.359834,0.239572,9.099205,-2.65,3.21,"1,645",True,True,bounded,no concluyente,False
+R-Y1,ECU,63,P-1,-10.381900,0.525145,9.884795,-7.61,-1.39,"1,645",False,False,bounded,no concluyente,False
+R-Y1,GTM,63,P-1,-1.565800,0.060272,12.989485,-2.68,-1.56,"1,645",False,False,two_rays,no concluyente,False
+R-Y1,GUY,53,P-1,-0.384273,0.013695,14.030150,-3.82,-2.31,"1,645",False,False,two_rays,no concluyente,False
+R-Y1,HND,63,sin minimo,4.264463,-0.249399,8.549469,1.12,-0.56,"1,645",False,False,real_line,no concluyente,False
+R-Y1,HTI,63,P-1,-0.292641,0.008390,17.440094,-1.40,-1.38,"1,645",False,False,two_rays,no concluyente,False
+R-Y1,MEX,63,sin minimo,3.123961,-0.226908,6.883751,-5.78,-4.80,"1,645",False,False,two_rays,no sustentada,False
+R-Y1,NIC,63,sin minimo,2.152108,-0.126030,8.538111,0.34,-0.69,"1,645",False,False,real_line,no sustentada,False
+R-Y1,PAN,63,P-1,-3.269315,0.148572,11.002473,-4.33,-1.24,"1,645",False,False,bounded,no concluyente,False
+R-Y1,PER,63,sin minimo,2.560905,-0.150118,8.529640,-0.24,-1.82,"1,645",False,False,two_rays,no concluyente,False
+R-Y1,PRY,63,U con giro dentro,-8.773213,0.481244,9.115141,-4.34,2.23,"1,645",True,True,bounded,no sustentada,False
+R-Y1,SUR,53,sin minimo,88.321051,-4.670705,9.454788,1.24,-5.04,"1,645",False,False,bounded,no concluyente,False
+R-Y1,TTO,63,P-1,-1.741460,0.051976,16.752586,-1.87,-2.09,"1,645",False,False,two_rays,no concluyente,False
+R-Y1,URY,63,sin minimo,0.143674,-0.024520,2.929707,-1.68,-4.25,"1,645",False,False,two_rays,no concluyente,False
+R-Y2,ARG,62,U con giro dentro,-9.658389,0.499603,9.666055,-2.83,1.54,"1,645",False,False,bounded,no sustentada,False
+R-Y2,BOL,62,sin minimo,-0.341896,-0.002656,-64.353660,-1.95,-3.21,"1,645",False,False,two_rays,no concluyente,False
+R-Y2,BRA,62,P-1,-3.691635,0.181001,10.197806,-18.97,-2.93,"1,645",False,False,bounded,no concluyente,False
+R-Y2,BRB,62,sin minimo,15.579151,-0.894477,8.708524,0.19,-2.38,"1,645",False,False,two_rays,no concluyente,False
+R-Y2,CHL,62,U con giro dentro,-17.810652,0.938526,9.488634,-5.90,5.95,"1,645",True,True,bounded,no sustentada,False
+R-Y2,COL,62,U con giro dentro,-7.450254,0.395555,9.417463,-6.10,0.87,"1,645",False,False,bounded,no concluyente,False
+R-Y2,CRI,62,U con giro dentro,-18.694212,1.021144,9.153564,-17.47,9.70,"1,645",True,True,bounded,no sustentada,True
+R-Y2,DOM,62,U con giro dentro,-4.069678,0.223118,9.120000,-4.98,4.04,"1,645",True,True,bounded,no concluyente,False
+R-Y2,ECU,62,P-1,-9.175544,0.478775,9.582320,-7.69,-1.47,"1,645",False,False,bounded,no sustentada,False
+R-Y2,GTM,62,sin minimo,1.110570,-0.094191,5.895297,-2.07,-2.13,"1,645",False,False,two_rays,no concluyente,False
+R-Y2,HND,62,sin minimo,1.384001,-0.086435,8.005982,0.51,-0.61,"1,645",False,False,real_line,no sustentada,False
+R-Y2,HTI,62,U con giro dentro,-5.686034,0.382981,7.423383,-1.07,0.88,"1,645",False,False,real_line,no concluyente,False
+R-Y2,MEX,62,P-1,-8.809814,0.437831,10.060751,-9.21,-0.96,"1,645",False,False,bounded,no sustentada,False
+R-Y2,NIC,62,U con giro dentro,-3.943984,0.239428,8.236277,-1.20,0.78,"1,645",False,False,real_line,no concluyente,False
+R-Y2,PAN,62,P-1,-4.355962,0.208077,10.467197,-3.41,-1.23,"1,645",False,False,bounded,no concluyente,False
+R-Y2,PER,62,sin minimo,1.296157,-0.082935,7.814307,-0.66,-1.68,"1,645",False,False,two_rays,no concluyente,False
+R-Y2,PRY,62,U con giro dentro,-6.669800,0.392912,8.487651,-2.75,1.93,"1,645",True,True,bounded,no sustentada,False
+R-Y2,TTO,62,sin minimo,-0.504909,-0.013613,-18.545087,-1.66,-2.29,"1,645",False,False,two_rays,no concluyente,False
+R-Y2,URY,62,sin minimo,1.928462,-0.121145,7.959333,-1.28,-4.35,"1,645",False,False,two_rays,no concluyente,False
+R-Y3,ARG,63,U con giro dentro,-1.128818,0.066211,8.524416,-0.57,3.14,"1,645",False,False,bounded,no concluyente,False
+R-Y3,BOL,63,sin minimo,1.568606,-0.092961,8.436874,1.48,-2.62,"1,645",False,False,bounded,no concluyente,False
+R-Y3,BRA,63,U con giro dentro,-3.584032,0.185342,9.668715,-9.76,0.77,"1,645",False,False,bounded,no concluyente,False
+R-Y3,BRB,63,U con giro dentro,-14.532413,0.724943,10.023141,-8.57,2.07,"1,645",True,True,bounded,sustentada,False
+R-Y3,CHL,63,U con giro dentro,-9.633379,0.509262,9.458180,-3.91,6.18,"1,645",True,True,bounded,no sustentada,False
+R-Y3,COL,63,U con giro dentro,-5.944526,0.316286,9.397401,-7.84,3.22,"1,645",True,True,bounded,no concluyente,False
+R-Y3,CRI,63,U con giro dentro,-16.128164,0.836500,9.640265,-10.78,6.90,"1,645",True,True,bounded,no sustentada,False
+R-Y3,DOM,63,U con giro dentro,-4.194720,0.227122,9.234493,-2.45,2.73,"1,645",True,True,bounded,no concluyente,False
+R-Y3,ECU,63,sin minimo,7.354242,-0.396415,9.275942,1.95,-0.73,"1,645",False,False,two_rays,no sustentada,False
+R-Y3,GTM,63,P-1,-4.757846,0.237867,10.001060,-5.07,-1.97,"1,645",False,False,bounded,no concluyente,False
+R-Y3,GUY,53,P-1,-0.348863,0.011636,14.991105,-3.73,-2.31,"1,645",False,False,two_rays,no concluyente,False
+R-Y3,HND,63,sin minimo,2.962699,-0.170421,8.692279,1.41,-0.18,"1,645",False,False,real_line,no concluyente,False
+R-Y3,HTI,63,sin minimo,0.110201,-0.011462,4.807324,-1.08,-1.58,"1,645",False,False,two_rays,no concluyente,False
+R-Y3,MEX,63,P-1,-6.962722,0.316783,10.989737,-6.93,-2.18,"1,645",False,False,two_rays,no sustentada,False
+R-Y3,NIC,63,sin minimo,3.943017,-0.229126,8.604464,0.92,-1.20,"1,645",False,False,real_line,no sustentada,False
+R-Y3,PAN,63,P-1,-3.351492,0.157740,10.623480,-5.12,-0.45,"1,645",False,False,bounded,no concluyente,False
+R-Y3,PER,63,sin minimo,0.533226,-0.044597,5.978228,-1.05,-2.94,"1,645",False,False,two_rays,no concluyente,False
+R-Y3,PRY,63,P-1,-6.367126,0.315735,10.083025,-5.55,-1.35,"1,645",False,False,bounded,no sustentada,False
+R-Y3,SUR,53,sin minimo,9.425140,-0.576174,8.179075,-0.85,-6.23,"1,645",False,False,bounded,no concluyente,False
+R-Y3,TTO,63,sin minimo,2.464893,-0.139287,8.848234,-0.40,-1.16,"1,645",False,False,two_rays,no concluyente,False
+R-Y3,URY,63,P-1,-1.054052,0.039372,13.385903,-2.78,-3.66,"1,645",False,False,two_rays,no concluyente,False
+R-Y3b,ARG,44,P-1,-0.377780,0.016916,11.166219,-1.18,-0.24,"1,645",False,False,real_line,no concluyente,False
+R-Y3b,BOL,44,sin minimo,-0.225187,-0.004396,-25.613746,-1.64,-3.63,"1,645",False,False,two_rays,no concluyente,False
+R-Y3b,BRA,44,sin minimo,4.124673,-0.222530,9.267681,1.85,-3.38,"1,645",False,False,bounded,no concluyente,False
+R-Y3b,BRB,44,U con giro dentro,-19.749430,0.991705,9.957314,-10.86,4.51,"1,645",True,True,bounded,no concluyente,False
+R-Y3b,CHL,44,P-1,-2.529490,0.120633,10.484221,-1.63,-0.29,"1,645",False,False,two_rays,no concluyente,False
+R-Y3b,COL,44,sin minimo,3.429634,-0.175030,9.797290,1.70,0.06,"1,645",False,False,two_rays,no concluyente,False
+R-Y3b,CRI,44,U con giro dentro,-6.777708,0.357035,9.491670,-2.02,4.51,"1,645",True,True,bounded,no concluyente,False
+R-Y3b,DOM,44,U con giro dentro,-6.888754,0.363427,9.477482,-2.76,2.22,"1,645",True,True,bounded,no concluyente,False
+R-Y3b,ECU,44,sin minimo,2.239099,-0.127383,8.788813,0.23,-0.67,"1,645",False,False,real_line,no concluyente,False
+R-Y3b,GTM,44,P-1,-11.587119,0.615529,9.412329,-5.99,-0.02,"1,645",False,False,bounded,no concluyente,False
+R-Y3b,GUY,44,P-1,-0.380135,0.013353,14.234590,-2.78,-2.00,"1,645",False,False,two_rays,no concluyente,False
+R-Y3b,HND,44,P-1,-2.905536,0.181518,8.003450,0.05,1.72,"1,645",False,False,two_rays,no concluyente,False
+R-Y3b,HTI,44,U con giro dentro,-4.119307,0.258777,7.959180,-3.30,1.63,"1,645",False,False,bounded,no concluyente,False
+R-Y3b,MEX,44,sin minimo,41.986394,-2.175523,9.649725,1.92,-4.59,"1,645",False,False,bounded,no concluyente,False
+R-Y3b,NIC,44,U con giro dentro,-11.030152,0.651046,8.471096,-2.32,4.10,"1,645",True,True,bounded,no concluyente,False
+R-Y3b,PAN,44,U con giro dentro,-4.639247,0.224564,10.329476,-3.07,0.65,"1,645",False,False,bounded,no concluyente,False
+R-Y3b,PER,44,U con giro dentro,-2.752214,0.149321,9.215785,-2.54,1.24,"1,645",False,False,bounded,no concluyente,False
+R-Y3b,PRY,44,U con giro dentro,-6.783616,0.388929,8.720894,-0.31,3.21,"1,645",False,False,two_rays,no sustentada,False
+R-Y3b,SUR,44,sin minimo,15.642289,-0.884121,8.846241,0.22,-5.56,"1,645",False,False,bounded,no concluyente,False
+R-Y3b,TTO,44,P-1,-3.821492,0.178494,10.704836,-3.02,-0.13,"1,645",False,False,two_rays,no concluyente,False
+R-Y3b,URY,44,P-1,-1.044220,0.041196,12.673913,-2.16,-1.63,"1,645",False,False,two_rays,no concluyente,False
+S-K1,ARG,63,U con giro dentro,-16.467350,0.819428,10.048082,-3.17,2.18,"1,645",True,True,bounded,no sustentada,False
+S-K1,BOL,63,sin minimo,0.191829,-0.029942,3.203361,-1.72,-3.10,"1,645",False,False,two_rays,no concluyente,False
+S-K1,BRA,63,P-1,-1.912231,0.073600,12.990774,-17.24,-5.05,"1,645",False,False,two_rays,no concluyente,False
+S-K1,BRB,63,sin minimo,11.781131,-0.666068,8.843790,-1.02,-4.79,"1,645",False,False,bounded,no concluyente,False
+S-K1,CHL,63,U con giro dentro,-13.302973,0.679863,9.783566,-6.91,5.46,"1,645",True,True,bounded,no sustentada,False
+S-K1,COL,63,U con giro dentro,-8.410978,0.460528,9.131887,-5.04,6.76,"1,645",True,True,bounded,no sustentada,False
+S-K1,CRI,63,U con giro dentro,-17.917508,0.931055,9.622157,-23.27,15.61,"1,645",True,True,bounded,no sustentada,True
+S-K1,DOM,63,U con giro dentro,-4.300990,0.237987,9.036171,-2.60,3.18,"1,645",True,True,bounded,no concluyente,False
+S-K1,ECU,63,U con giro dentro,-13.799620,0.726780,9.493664,-7.93,0.67,"1,645",False,False,bounded,no sustentada,False
+S-K1,GTM,63,P-1,-1.074344,0.024419,21.997675,-5.25,-3.77,"1,645",False,False,two_rays,no sustentada,False
+S-K1,GUY,63,U con giro dentro,-3.966809,0.189849,10.447271,-5.59,1.20,"1,645",False,False,bounded,no concluyente,False
+S-K1,HND,63,sin minimo,0.493492,-0.035352,6.979622,1.84,-4.89,"1,645",False,False,bounded,no concluyente,False
+S-K1,HTI,63,U con giro dentro,-2.357423,0.142981,8.243819,-0.50,0.57,"1,645",False,False,real_line,no concluyente,False
+S-K1,MEX,63,sin minimo,-0.439825,-0.034339,-6.404194,-7.62,-4.91,"1,645",False,False,two_rays,no sustentada,False
+S-K1,NIC,63,sin minimo,3.420464,-0.198828,8.601586,1.56,-2.53,"1,645",False,False,bounded,no sustentada,False
+S-K1,PAN,63,U con giro dentro,-4.573374,0.218122,10.483535,-4.30,0.02,"1,645",False,False,bounded,no concluyente,False
+S-K1,PER,63,sin minimo,1.391394,-0.085133,8.171911,-0.63,-1.67,"1,645",False,False,two_rays,no concluyente,False
+S-K1,PRY,63,sin minimo,15.077429,-0.944150,7.984660,-6.30,-24.41,"1,645",False,False,bounded,no sustentada,False
+S-K1,SUR,63,sin minimo,35.374835,-1.935848,9.136779,-0.77,-5.28,"1,645",False,False,bounded,no concluyente,False
+S-K1,TTO,63,P-1,-2.400296,0.086204,13.922109,-1.66,-1.71,"1,645",False,False,two_rays,no concluyente,False
+S-K1,URY,63,sin minimo,1.299187,-0.082423,7.881251,-1.28,-3.97,"1,645",False,False,two_rays,no concluyente,False
+S-K2,ARG,63,U con giro dentro,-15.187412,0.749041,10.137903,-3.87,1.39,"1,645",False,False,bounded,no sustentada,False
+S-K2,BOL,63,P-1,-0.996046,0.032473,15.336455,-2.46,-3.27,"1,645",False,False,two_rays,no concluyente,False
+S-K2,BRA,63,P-1,-2.238233,0.092267,12.129143,-15.89,-4.20,"1,645",False,False,bounded,no concluyente,False
+S-K2,BRB,63,sin minimo,11.962500,-0.676341,8.843546,-1.15,-5.40,"1,645",False,False,bounded,no concluyente,False
+S-K2,CHL,63,U con giro dentro,-13.761414,0.711055,9.676761,-6.05,6.51,"1,645",True,True,bounded,no sustentada,False
+S-K2,COL,63,U con giro dentro,-7.535164,0.388037,9.709330,-4.74,0.51,"1,645",False,False,bounded,no concluyente,False
+S-K2,CRI,63,U con giro dentro,-18.816640,0.980335,9.597048,-14.24,10.28,"1,645",True,True,bounded,no concluyente,True
+S-K2,DOM,63,U con giro dentro,-4.459652,0.245352,9.088278,-2.72,2.99,"1,645",True,True,bounded,no concluyente,False
+S-K2,ECU,63,U con giro dentro,-14.798048,0.778043,9.509783,-6.63,0.44,"1,645",False,False,bounded,no concluyente,False
+S-K2,GTM,63,P-1,-4.071456,0.202991,10.028666,-2.56,-0.82,"1,645",False,False,two_rays,no concluyente,False
+S-K2,GUY,63,U con giro dentro,-4.145855,0.200276,10.350344,-6.00,1.73,"1,645",True,True,bounded,no concluyente,False
+S-K2,HND,63,sin minimo,0.572830,-0.040559,7.061655,2.38,-5.51,"1,645",False,False,bounded,no concluyente,False
+S-K2,HTI,63,U con giro dentro,-2.979780,0.179704,8.290808,-0.80,0.67,"1,645",False,False,real_line,no concluyente,False
+S-K2,MEX,63,sin minimo,0.092866,-0.066198,0.701433,-6.15,-4.14,"1,645",False,False,two_rays,no sustentada,False
+S-K2,NIC,63,sin minimo,2.755448,-0.163550,8.423887,0.20,-0.92,"1,645",False,False,real_line,no sustentada,False
+S-K2,PAN,63,P-1,-5.372313,0.255142,10.528095,-4.28,-0.17,"1,645",False,False,bounded,no concluyente,False
+S-K2,PER,63,sin minimo,1.134849,-0.072375,7.840117,-0.77,-1.56,"1,645",False,False,two_rays,no sustentada,False
+S-K2,PRY,63,P-1,-1.905345,0.096606,9.861455,-0.98,-0.07,"1,645",False,False,real_line,no sustentada,False
+S-K2,SUR,63,sin minimo,12.339719,-0.695086,8.876403,-0.82,-2.33,"1,645",False,False,two_rays,no sustentada,False
+S-K2,TTO,63,P-1,-2.381843,0.085281,13.964705,-1.73,-1.78,"1,645",False,False,two_rays,sustentada,False
+S-K2,URY,63,sin minimo,2.056921,-0.117449,8.756650,-0.70,-3.73,"1,645",False,False,two_rays,no concluyente,False

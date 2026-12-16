@@ -1,0 +1,331 @@
+espec,iso3,forma_A,forma,misma_forma,mismo_signo_b2,lm_1645_A,lm_1645,misma_lm_1645,conserva
+S-V1,ARG,U con giro dentro,P-1,False,True,False,False,True,False
+S-V1,BOL,P-1,P-1,True,True,False,False,True,True
+S-V1,BRA,P-1,sin minimo,False,False,False,False,True,False
+S-V1,BRB,sin minimo,P-1,False,False,False,False,True,False
+S-V1,CHL,U con giro dentro,P-1,False,True,True,False,False,False
+S-V1,COL,U con giro dentro,sin minimo,False,False,False,False,True,False
+S-V1,CRI,U con giro dentro,P-1,False,True,True,False,False,False
+S-V1,DOM,U con giro dentro,U con giro dentro,True,True,True,False,False,False
+S-V1,ECU,U con giro dentro,P-1,False,True,False,False,True,False
+S-V1,GTM,P-1,U con giro dentro,False,True,False,True,False,False
+S-V1,GUY,U con giro dentro,P-1,False,True,False,False,True,False
+S-V1,HND,sin minimo,sin minimo,True,True,False,False,True,True
+S-V1,HTI,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-V1,MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-V1,NIC,sin minimo,U con giro dentro,False,False,False,True,False,False
+S-V1,PAN,P-1,U con giro dentro,False,True,False,False,True,False
+S-V1,PER,sin minimo,P-1,False,False,False,False,True,False
+S-V1,PRY,sin minimo,U con giro dentro,False,False,False,False,True,False
+S-V1,SUR,sin minimo,P-1,False,False,False,False,True,False
+S-V1,TTO,P-1,P-1,True,True,False,False,True,True
+S-V1,URY,sin minimo,sin minimo,True,True,False,False,True,True
+S-V2,ARG,U con giro dentro,P-1,False,True,False,False,True,False
+S-V2,BOL,P-1,P-1,True,True,False,False,True,True
+S-V2,BRA,P-1,sin minimo,False,False,False,False,True,False
+S-V2,BRB,sin minimo,U con giro dentro,False,False,False,False,True,False
+S-V2,CHL,U con giro dentro,P-1,False,True,True,False,False,False
+S-V2,COL,U con giro dentro,sin minimo,False,False,False,False,True,False
+S-V2,CRI,U con giro dentro,P-1,False,True,True,False,False,False
+S-V2,DOM,U con giro dentro,U con giro dentro,True,True,True,False,False,False
+S-V2,ECU,U con giro dentro,P-1,False,True,False,False,True,False
+S-V2,GTM,P-1,U con giro dentro,False,True,False,True,False,False
+S-V2,GUY,U con giro dentro,P-1,False,True,False,False,True,False
+S-V2,HND,sin minimo,sin minimo,True,True,False,False,True,True
+S-V2,HTI,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-V2,MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-V2,NIC,sin minimo,U con giro dentro,False,False,False,True,False,False
+S-V2,PAN,P-1,P-1,True,True,False,False,True,True
+S-V2,PER,sin minimo,P-1,False,False,False,False,True,False
+S-V2,PRY,sin minimo,U con giro dentro,False,False,False,False,True,False
+S-V2,SUR,sin minimo,P-1,False,False,False,False,True,False
+S-V2,TTO,P-1,P-1,True,True,False,False,True,True
+S-V2,URY,sin minimo,sin minimo,True,True,False,False,True,True
+S-V3,ARG,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-V3,BOL,P-1,P-1,True,True,False,False,True,True
+S-V3,BRA,P-1,P-1,True,True,False,False,True,True
+S-V3,BRB,sin minimo,sin minimo,True,True,False,False,True,True
+S-V3,CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-V3,COL,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-V3,CRI,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-V3,DOM,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-V3,ECU,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-V3,GTM,P-1,U con giro dentro,False,True,False,False,True,False
+S-V3,GUY,U con giro dentro,U con giro dentro,True,True,False,True,False,False
+S-V3,HND,sin minimo,sin minimo,True,True,False,False,True,True
+S-V3,HTI,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-V3,MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-V3,NIC,sin minimo,sin minimo,True,True,False,False,True,True
+S-V3,PAN,P-1,U con giro dentro,False,True,False,False,True,False
+S-V3,PER,sin minimo,sin minimo,True,True,False,False,True,True
+S-V3,PRY,sin minimo,sin minimo,True,True,False,False,True,True
+S-V3,SUR,sin minimo,sin minimo,True,True,False,False,True,True
+S-V3,TTO,P-1,P-1,True,True,False,False,True,True
+S-V3,URY,sin minimo,sin minimo,True,True,False,False,True,True
+S-R1,ECU,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-C1,ARG,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-C1,BOL,P-1,P-1,True,True,False,False,True,True
+S-C1,BRA,P-1,P-1,True,True,False,False,True,True
+S-C1,BRB,sin minimo,sin minimo,True,True,False,False,True,True
+S-C1,CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-C1,COL,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-C1,CRI,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-C1,DOM,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-C1,ECU,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-C1,GTM,P-1,P-1,True,True,False,False,True,True
+S-C1,GUY,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-C1,HND,sin minimo,sin minimo,True,True,False,False,True,True
+S-C1,HTI,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-C1,MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-C1,NIC,sin minimo,sin minimo,True,True,False,False,True,True
+S-C1,PAN,P-1,U con giro dentro,False,True,False,False,True,False
+S-C1,PER,sin minimo,sin minimo,True,True,False,False,True,True
+S-C1,PRY,sin minimo,U con giro dentro,False,False,False,False,True,False
+S-C1,SUR,sin minimo,sin minimo,True,True,False,False,True,True
+S-C1,TTO,P-1,P-1,True,True,False,False,True,True
+S-C1,URY,sin minimo,sin minimo,True,True,False,False,True,True
+S-C2,ARG,U con giro dentro,U con giro dentro,True,True,False,True,False,False
+S-C2,BOL,P-1,P-1,True,True,False,False,True,True
+S-C2,BRA,P-1,P-1,True,True,False,False,True,True
+S-C2,BRB,sin minimo,sin minimo,True,True,False,False,True,True
+S-C2,CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-C2,COL,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-C2,CRI,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-C2,DOM,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-C2,ECU,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-C2,GTM,P-1,P-1,True,True,False,False,True,True
+S-C2,GUY,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-C2,HND,sin minimo,sin minimo,True,True,False,False,True,True
+S-C2,HTI,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-C2,MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-C2,NIC,sin minimo,sin minimo,True,True,False,False,True,True
+S-C2,PAN,P-1,U con giro dentro,False,True,False,False,True,False
+S-C2,PER,sin minimo,sin minimo,True,True,False,False,True,True
+S-C2,PRY,sin minimo,P-1,False,False,False,False,True,False
+S-C2,SUR,sin minimo,sin minimo,True,True,False,False,True,True
+S-C2,TTO,P-1,P-1,True,True,False,False,True,True
+S-C2,URY,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y1,ARG,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+R-Y1,BOL,P-1,sin minimo,False,False,False,False,True,False
+R-Y1,BRA,P-1,P-1,True,True,False,False,True,True
+R-Y1,BRB,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y1,CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+R-Y1,COL,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+R-Y1,CRI,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+R-Y1,DOM,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+R-Y1,ECU,U con giro dentro,P-1,False,True,False,False,True,False
+R-Y1,GTM,P-1,P-1,True,True,False,False,True,True
+R-Y1,GUY,U con giro dentro,P-1,False,True,False,False,True,False
+R-Y1,HND,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y1,HTI,U con giro dentro,P-1,False,True,False,False,True,False
+R-Y1,MEX,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y1,NIC,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y1,PAN,P-1,P-1,True,True,False,False,True,True
+R-Y1,PER,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y1,PRY,sin minimo,U con giro dentro,False,False,False,True,False,False
+R-Y1,SUR,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y1,TTO,P-1,P-1,True,True,False,False,True,True
+R-Y1,URY,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y2,ARG,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+R-Y2,BOL,P-1,sin minimo,False,False,False,False,True,False
+R-Y2,BRA,P-1,P-1,True,True,False,False,True,True
+R-Y2,BRB,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y2,CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+R-Y2,COL,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+R-Y2,CRI,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+R-Y2,DOM,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+R-Y2,ECU,U con giro dentro,P-1,False,True,False,False,True,False
+R-Y2,GTM,P-1,sin minimo,False,False,False,False,True,False
+R-Y2,HND,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y2,HTI,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+R-Y2,MEX,sin minimo,P-1,False,False,False,False,True,False
+R-Y2,NIC,sin minimo,U con giro dentro,False,False,False,False,True,False
+R-Y2,PAN,P-1,P-1,True,True,False,False,True,True
+R-Y2,PER,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y2,PRY,sin minimo,U con giro dentro,False,False,False,True,False,False
+R-Y2,TTO,P-1,sin minimo,False,False,False,False,True,False
+R-Y2,URY,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y3,ARG,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+R-Y3,BOL,P-1,sin minimo,False,False,False,False,True,False
+R-Y3,BRA,P-1,U con giro dentro,False,True,False,False,True,False
+R-Y3,BRB,sin minimo,U con giro dentro,False,False,False,True,False,False
+R-Y3,CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+R-Y3,COL,U con giro dentro,U con giro dentro,True,True,False,True,False,False
+R-Y3,CRI,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+R-Y3,DOM,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+R-Y3,ECU,U con giro dentro,sin minimo,False,False,False,False,True,False
+R-Y3,GTM,P-1,P-1,True,True,False,False,True,True
+R-Y3,GUY,U con giro dentro,P-1,False,True,False,False,True,False
+R-Y3,HND,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y3,HTI,U con giro dentro,sin minimo,False,False,False,False,True,False
+R-Y3,MEX,sin minimo,P-1,False,False,False,False,True,False
+R-Y3,NIC,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y3,PAN,P-1,P-1,True,True,False,False,True,True
+R-Y3,PER,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y3,PRY,sin minimo,P-1,False,False,False,False,True,False
+R-Y3,SUR,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y3,TTO,P-1,sin minimo,False,False,False,False,True,False
+R-Y3,URY,sin minimo,P-1,False,False,False,False,True,False
+R-Y3b,ARG,U con giro dentro,P-1,False,True,False,False,True,False
+R-Y3b,BOL,P-1,sin minimo,False,False,False,False,True,False
+R-Y3b,BRA,P-1,sin minimo,False,False,False,False,True,False
+R-Y3b,BRB,sin minimo,U con giro dentro,False,False,False,True,False,False
+R-Y3b,CHL,U con giro dentro,P-1,False,True,True,False,False,False
+R-Y3b,COL,U con giro dentro,sin minimo,False,False,False,False,True,False
+R-Y3b,CRI,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+R-Y3b,DOM,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+R-Y3b,ECU,U con giro dentro,sin minimo,False,False,False,False,True,False
+R-Y3b,GTM,P-1,P-1,True,True,False,False,True,True
+R-Y3b,GUY,U con giro dentro,P-1,False,True,False,False,True,False
+R-Y3b,HND,sin minimo,P-1,False,False,False,False,True,False
+R-Y3b,HTI,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+R-Y3b,MEX,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y3b,NIC,sin minimo,U con giro dentro,False,False,False,True,False,False
+R-Y3b,PAN,P-1,U con giro dentro,False,True,False,False,True,False
+R-Y3b,PER,sin minimo,U con giro dentro,False,False,False,False,True,False
+R-Y3b,PRY,sin minimo,U con giro dentro,False,False,False,False,True,False
+R-Y3b,SUR,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y3b,TTO,P-1,P-1,True,True,False,False,True,True
+R-Y3b,URY,sin minimo,P-1,False,False,False,False,True,False
+S-K1,ARG,U con giro dentro,U con giro dentro,True,True,False,True,False,False
+S-K1,BOL,P-1,sin minimo,False,False,False,False,True,False
+S-K1,BRA,P-1,P-1,True,True,False,False,True,True
+S-K1,BRB,sin minimo,sin minimo,True,True,False,False,True,True
+S-K1,CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-K1,COL,U con giro dentro,U con giro dentro,True,True,False,True,False,False
+S-K1,CRI,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-K1,DOM,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-K1,ECU,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-K1,GTM,P-1,P-1,True,True,False,False,True,True
+S-K1,GUY,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-K1,HND,sin minimo,sin minimo,True,True,False,False,True,True
+S-K1,HTI,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-K1,MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-K1,NIC,sin minimo,sin minimo,True,True,False,False,True,True
+S-K1,PAN,P-1,U con giro dentro,False,True,False,False,True,False
+S-K1,PER,sin minimo,sin minimo,True,True,False,False,True,True
+S-K1,PRY,sin minimo,sin minimo,True,True,False,False,True,True
+S-K1,SUR,sin minimo,sin minimo,True,True,False,False,True,True
+S-K1,TTO,P-1,P-1,True,True,False,False,True,True
+S-K1,URY,sin minimo,sin minimo,True,True,False,False,True,True
+S-K2,ARG,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-K2,BOL,P-1,P-1,True,True,False,False,True,True
+S-K2,BRA,P-1,P-1,True,True,False,False,True,True
+S-K2,BRB,sin minimo,sin minimo,True,True,False,False,True,True
+S-K2,CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-K2,COL,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-K2,CRI,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-K2,DOM,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-K2,ECU,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-K2,GTM,P-1,P-1,True,True,False,False,True,True
+S-K2,GUY,U con giro dentro,U con giro dentro,True,True,False,True,False,False
+S-K2,HND,sin minimo,sin minimo,True,True,False,False,True,True
+S-K2,HTI,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-K2,MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-K2,NIC,sin minimo,sin minimo,True,True,False,False,True,True
+S-K2,PAN,P-1,P-1,True,True,False,False,True,True
+S-K2,PER,sin minimo,sin minimo,True,True,False,False,True,True
+S-K2,PRY,sin minimo,P-1,False,False,False,False,True,False
+S-K2,SUR,sin minimo,sin minimo,True,True,False,False,True,True
+S-K2,TTO,P-1,P-1,True,True,False,False,True,True
+S-K2,URY,sin minimo,sin minimo,True,True,False,False,True,True
+S-V1,bloque CAN,P-1,U con giro dentro,False,True,False,True,False,False
+S-V1,bloque CHL,U con giro dentro,P-1,False,True,True,False,False,False
+S-V1,bloque MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-V1,bloque CAN6,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-V1,bloque resto-15,P-1,U con giro dentro,False,True,False,True,False,False
+S-V1,bloque ALC-21,P-1,U con giro dentro,False,True,False,True,False,False
+S-V1,bloque resto-14 (sin HND),P-1,U con giro dentro,False,True,False,True,False,False
+S-V1,bloque ALC-20 (sin HND),P-1,U con giro dentro,False,True,False,True,False,False
+S-V2,bloque CAN,P-1,U con giro dentro,False,True,False,True,False,False
+S-V2,bloque CHL,U con giro dentro,P-1,False,True,True,False,False,False
+S-V2,bloque MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-V2,bloque CAN6,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-V2,bloque resto-15,P-1,U con giro dentro,False,True,False,True,False,False
+S-V2,bloque ALC-21,P-1,U con giro dentro,False,True,False,True,False,False
+S-V2,bloque resto-14 (sin HND),P-1,U con giro dentro,False,True,False,True,False,False
+S-V2,bloque ALC-20 (sin HND),P-1,U con giro dentro,False,True,False,True,False,False
+S-V3,bloque CAN,P-1,P-1,True,True,False,False,True,True
+S-V3,bloque CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-V3,bloque MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-V3,bloque CAN6,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-V3,bloque resto-15,P-1,P-1,True,True,False,False,True,True
+S-V3,bloque ALC-21,P-1,P-1,True,True,False,False,True,True
+S-V3,bloque resto-14 (sin HND),P-1,P-1,True,True,False,False,True,True
+S-V3,bloque ALC-20 (sin HND),P-1,U con giro dentro,False,True,False,False,True,False
+S-M1,bloque CAN,P-1,P-1,True,True,False,False,True,True
+S-M1,bloque CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-M2,bloque CAN,P-1,P-1,True,True,False,False,True,True
+S-M2,bloque CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-M2,bloque MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-M2,bloque CAN6,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-M4,bloque CAN,P-1,P-1,True,True,False,False,True,True
+S-M4,bloque CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-M4,bloque MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-M4,bloque CAN6,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-R1,bloque CAN,P-1,P-1,True,True,False,False,True,True
+S-R1,bloque CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-R1,bloque MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-R1,bloque CAN6,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-R1,bloque ALC-21,P-1,P-1,True,True,False,False,True,True
+S-R1,bloque ALC-20 (sin HND),P-1,P-1,True,True,False,False,True,True
+S-C1,bloque CAN,P-1,P-1,True,True,False,False,True,True
+S-C1,bloque CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-C1,bloque MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-C1,bloque CAN6,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-C1,bloque resto-15,P-1,U con giro dentro,False,True,False,False,True,False
+S-C1,bloque ALC-21,P-1,U con giro dentro,False,True,False,False,True,False
+S-C1,bloque resto-14 (sin HND),P-1,U con giro dentro,False,True,False,False,True,False
+S-C1,bloque ALC-20 (sin HND),P-1,U con giro dentro,False,True,False,False,True,False
+S-C2,bloque CAN,P-1,P-1,True,True,False,False,True,True
+S-C2,bloque CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-C2,bloque MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-C2,bloque CAN6,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-C2,bloque resto-15,P-1,U con giro dentro,False,True,False,False,True,False
+S-C2,bloque ALC-21,P-1,U con giro dentro,False,True,False,False,True,False
+S-C2,bloque resto-14 (sin HND),P-1,U con giro dentro,False,True,False,False,True,False
+S-C2,bloque ALC-20 (sin HND),P-1,U con giro dentro,False,True,False,False,True,False
+R-Y1,bloque CAN,P-1,P-1,True,True,False,False,True,True
+R-Y1,bloque CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+R-Y1,bloque MEX,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y1,bloque CAN6,U con giro dentro,P-1,False,True,False,False,True,False
+R-Y1,bloque resto-15,P-1,sin minimo,False,False,False,False,True,False
+R-Y1,bloque ALC-21,P-1,sin minimo,False,False,False,False,True,False
+R-Y1,bloque resto-14 (sin HND),P-1,sin minimo,False,False,False,False,True,False
+R-Y1,bloque ALC-20 (sin HND),P-1,sin minimo,False,False,False,False,True,False
+R-Y2,bloque CAN,P-1,P-1,True,True,False,False,True,True
+R-Y2,bloque CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+R-Y2,bloque MEX,sin minimo,P-1,False,False,False,False,True,False
+R-Y2,bloque CAN6,U con giro dentro,U con giro dentro,True,True,False,True,False,False
+R-Y3,bloque CAN,P-1,sin minimo,False,False,False,False,True,False
+R-Y3,bloque CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+R-Y3,bloque MEX,sin minimo,P-1,False,False,False,False,True,False
+R-Y3,bloque CAN6,U con giro dentro,P-1,False,True,False,False,True,False
+R-Y3,bloque resto-15,P-1,P-1,True,True,False,False,True,True
+R-Y3,bloque ALC-21,P-1,P-1,True,True,False,False,True,True
+R-Y3,bloque resto-14 (sin HND),P-1,P-1,True,True,False,False,True,True
+R-Y3,bloque ALC-20 (sin HND),P-1,P-1,True,True,False,False,True,True
+R-Y3b,bloque CAN,P-1,sin minimo,False,False,False,False,True,False
+R-Y3b,bloque CHL,U con giro dentro,P-1,False,True,True,False,False,False
+R-Y3b,bloque MEX,sin minimo,sin minimo,True,True,False,False,True,True
+R-Y3b,bloque CAN6,U con giro dentro,sin minimo,False,False,False,False,True,False
+R-Y3b,bloque resto-15,P-1,U con giro dentro,False,True,False,True,False,False
+R-Y3b,bloque ALC-21,P-1,U con giro dentro,False,True,False,False,True,False
+R-Y3b,bloque resto-14 (sin HND),P-1,U con giro dentro,False,True,False,True,False,False
+R-Y3b,bloque ALC-20 (sin HND),P-1,U con giro dentro,False,True,False,False,True,False
+S-K1,bloque CAN,P-1,U con giro dentro,False,True,False,True,False,False
+S-K1,bloque CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-K1,bloque MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-K1,bloque CAN6,U con giro dentro,U con giro dentro,True,True,False,True,False,False
+S-K1,bloque resto-15,P-1,sin minimo,False,False,False,False,True,False
+S-K1,bloque ALC-21,P-1,P-1,True,True,False,False,True,True
+S-K1,bloque resto-14 (sin HND),P-1,sin minimo,False,False,False,False,True,False
+S-K1,bloque ALC-20 (sin HND),P-1,P-1,True,True,False,False,True,True
+S-K2,bloque CAN,P-1,P-1,True,True,False,False,True,True
+S-K2,bloque CHL,U con giro dentro,U con giro dentro,True,True,True,True,True,True
+S-K2,bloque MEX,sin minimo,sin minimo,True,True,False,False,True,True
+S-K2,bloque CAN6,U con giro dentro,U con giro dentro,True,True,False,False,True,True
+S-K2,bloque resto-15,P-1,P-1,True,True,False,False,True,True
+S-K2,bloque ALC-21,P-1,U con giro dentro,False,True,False,False,True,False
+S-K2,bloque resto-14 (sin HND),P-1,P-1,True,True,False,False,True,True
+S-K2,bloque ALC-20 (sin HND),P-1,U con giro dentro,False,True,False,False,True,False
