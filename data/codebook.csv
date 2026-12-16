@@ -1,0 +1,105 @@
+variable,label,unit,source,licence_of_source,construction_or_note
+iso3,ISO 3166-1 alpha-3 code,text,World Development Indicators (updated 8 Oct 2026),CC BY 4.0,
+pais,Name of the economy (WDI),text,World Development Indicators (updated 8 Oct 2026),CC BY 4.0,
+anio,Year,year,constructed,constructed,1960 is the initial observation; the main window is 1961-2023 (T = 63)
+bloque,Analysis block,text,constructed,constructed,"CAN (Bolivia, Colombia, Ecuador, Peru), CHL (contrast), MEX (comparator), resto (15 economies), fuera_panel (JAM, SLV, VEN)"
+u_panel21,Balanced panel of 21 economies,0/1,constructed,constructed,
+u_ac12,Economies with complete consumption accounts (12),0/1,constructed,constructed,flag +++ or ++ and EFc > 0 in every year 1961-2023
+u_b10,Economies of the self-employment specification (10),0/1,constructed,constructed,
+u_sm1,Sample sensitivity S-M1: South America (11),0/1,constructed,constructed,
+u_sm2,Sample sensitivity S-M2: without non-core economies with footprint flag + (13),0/1,constructed,constructed,
+u_sm3,Sample sensitivity S-M3: Venezuela,0/1,constructed,constructed,
+u_sm4,Sample sensitivity S-M4: Jamaica and El Salvador (unbalanced),0/1,constructed,constructed,
+v_principal,Main window 1961-2023,0/1,constructed,constructed,
+v_sv1,Window 1990-2023 (S-V1),0/1,constructed,constructed,
+v_sv2,"Window 1991-2023 (S-V2, S-R3 and the self-employment specification)",0/1,constructed,constructed,
+v_sv3,Window 1961-2025 (S-V3; includes footprint years with flag E),0/1,constructed,constructed,
+v_sv4,"Window 1961-2019 (S-V4, without the pandemic)",0/1,constructed,constructed,
+v_sm3,Window 1961-2014 (Venezuela),0/1,constructed,constructed,
+v_ry2,"Window 1961-2022 (income from Maddison, R-Y2)",0/1,constructed,constructed,
+v_ry3b,Window 1980-2023 (R-Y3b),0/1,constructed,constructed,
+v_sr2_calib,Window 1961-1990: calibration period of the break detector (S-R2),0/1,constructed,constructed,
+bc_tot_gha,Total biocapacity,global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,biocap_total_gha
+efp_tot_gha,"Production ecological footprint, total",global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,efp_total_gha
+efc_tot_gha,"Consumption ecological footprint, total",global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,efc_total_gha; empty where the accounts do not publish trade
+bc_pc_gha,"Biocapacity per capita, as published",gha per person,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,rounded to two decimals by the source; not used for the LCF
+efp_pc_gha,"Production footprint per capita, as published",gha per person,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,rounded to two decimals by the source; not used for the LCF
+efc_pc_gha,"Consumption footprint per capita, as published",gha per person,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,rounded to two decimals by the source; not used for the LCF
+nefba_pop_miles,Population of the footprint accounts (UN population),thousand persons,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,population term P of identity (1): 1000 x nefba_pop_miles
+nefba_flag,Publication and quality flag of the footprint accounts,text,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,"+++, ++ and + publish BC and EFp; + publishes no trade or consumption; E: estimated"
+nefba_e,Year with flag E (2024-2025),0/1,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,
+ln_bc_tot,Log of total biocapacity,log,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,ln(bc_tot_gha)
+ln_efp_tot,Log of the total production footprint,log,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,ln(efp_tot_gha)
+ln_efc_tot,Log of the total consumption footprint,log,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,ln(efc_tot_gha)
+lcf_p,Production load capacity factor,ratio (> 1 = surplus),"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,bc_tot_gha / efp_tot_gha
+lcf_c,Consumption load capacity factor,ratio (> 1 = surplus),"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,bc_tot_gha / efc_tot_gha
+ln_lcf_p,Log of the production LCF (dependent variable of specification 4),log,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,ln_bc_tot - ln_efp_tot; independent of population
+ln_lcf_c,Log of the consumption LCF,log,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0",CC BY-SA 4.0,ln_bc_tot - ln_efc_tot
+ln_y_ppa2021,"Log GDP per capita, constant 2021 PPP dollars (main income, x in the CPR)",log,World Development Indicators (updated 8 Oct 2026),CC BY 4.0,"ln(kappa x wdi_kd), kappa = PPP-2021 / constant-2015 conversion factor (data/ppp_kappa.csv); Trinidad and Tobago: GDP at constant prices over the population of the World Population Prospects 2024, because the WDI population series has a break in 2005"
+ln_y_ppa2021_wdi,"Log GDP per capita, constant 2021 PPP dollars, with the WDI population",log,World Development Indicators (updated 8 Oct 2026),CC BY 4.0,equal to ln_y_ppa2021 except for Trinidad and Tobago
+wdi_kd,GDP per capita at constant prices,constant 2015 USD,World Development Indicators (updated 8 Oct 2026),CC BY 4.0,NY.GDP.PCAP.KD
+wdi_pop,Total population,persons,World Development Indicators (updated 8 Oct 2026),CC BY 4.0,SP.POP.TOTL
+pop_ingreso,Population in the denominator of the main income series,persons,World Development Indicators (updated 8 Oct 2026); World Population Prospects 2024 for TTO,CC BY 4.0 (WDI); CC BY 3.0 IGO (WPP 2024),SP.POP.TOTL; Trinidad and Tobago: WPP 2024 PopTotal x 1000
+ln_pwt_rgdpna_pc,Log real GDP per capita at constant national prices (Penn World Table),log,Penn World Table 11.0,CC BY 4.0,ln(rgdpna / pop)
+ln_pwt_rgdpo_pc,Log output-side real GDP per capita (Penn World Table),log,Penn World Table 11.0,CC BY 4.0,ln(rgdpo / pop)
+ln_mpd_gdppc,Log GDP per capita (Maddison Project),log,Maddison Project Database 2023,CC BY 4.0,ln(gdppc)
+v2x_pubcorr,Public sector corruption index (main control),"index 0-1, higher = more corruption",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2x_pubcorr
+v2x_pubcorr_codelow,Public sector corruption index (main control): lower bound of the 68 % HPD interval,"index 0-1, higher = more corruption",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2x_pubcorr_codelow
+v2x_pubcorr_codehigh,Public sector corruption index (main control): upper bound of the 68 % HPD interval,"index 0-1, higher = more corruption",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2x_pubcorr_codehigh
+finst_snr_v2x_pubcorr,Within-country signal-to-noise ratio of v2x_pubcorr,ratio,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"sd of the residual on (1, t), 1961-2023, over the mean half-width of the HPD interval"
+v2excrptps,Public sector corrupt exchanges,"measurement-model scale, higher = less corruption",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2excrptps
+v2exthftps,Public sector theft and embezzlement,"measurement-model scale, higher = less corruption",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2exthftps
+v2clrspct,Rigorous and impartial public administration,"measurement-model scale, higher = better",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2clrspct
+v2cltrnslw,Transparent laws with predictable enforcement,"measurement-model scale, higher = better",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2cltrnslw
+v2svstterr,State authority over territory,% of territory,V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2svstterr
+v2svstterr_sd,State authority over territory: published standard deviation,V-Dem scale,V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2svstterr_sd
+v2x_rule,Rule of law index,"index 0-1, higher = better",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2x_rule
+v2x_corr,Political corruption index,"index 0-1, higher = more corruption",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2x_corr
+v2x_execorr,Executive corruption index,"index 0-1, higher = more corruption",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2x_execorr
+v2excrptps_codelow,Public sector corrupt exchanges: lower bound of the 68 % HPD interval,"measurement-model scale, higher = less corruption",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2excrptps_codelow
+v2excrptps_codehigh,Public sector corrupt exchanges: upper bound of the 68 % HPD interval,"measurement-model scale, higher = less corruption",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2excrptps_codehigh
+v2exthftps_codelow,Public sector theft and embezzlement: lower bound of the 68 % HPD interval,"measurement-model scale, higher = less corruption",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2exthftps_codelow
+v2exthftps_codehigh,Public sector theft and embezzlement: upper bound of the 68 % HPD interval,"measurement-model scale, higher = less corruption",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2exthftps_codehigh
+v2clrspct_codelow,Rigorous and impartial public administration: lower bound of the 68 % HPD interval,"measurement-model scale, higher = better",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2clrspct_codelow
+v2clrspct_codehigh,Rigorous and impartial public administration: upper bound of the 68 % HPD interval,"measurement-model scale, higher = better",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2clrspct_codehigh
+v2cltrnslw_codelow,Transparent laws with predictable enforcement: lower bound of the 68 % HPD interval,"measurement-model scale, higher = better",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2cltrnslw_codelow
+v2cltrnslw_codehigh,Transparent laws with predictable enforcement: upper bound of the 68 % HPD interval,"measurement-model scale, higher = better",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2cltrnslw_codehigh
+v2svstterr_codelow,State authority over territory: lower bound of the 68 % HPD interval,% of territory,V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2svstterr_codelow
+v2svstterr_codehigh,State authority over territory: upper bound of the 68 % HPD interval,% of territory,V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2svstterr_codehigh
+v2x_rule_codelow,Rule of law index: lower bound of the 68 % HPD interval,"index 0-1, higher = better",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2x_rule_codelow
+v2x_rule_codehigh,Rule of law index: upper bound of the 68 % HPD interval,"index 0-1, higher = better",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2x_rule_codehigh
+v2x_corr_codelow,Political corruption index: lower bound of the 68 % HPD interval,"index 0-1, higher = more corruption",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2x_corr_codelow
+v2x_corr_codehigh,Political corruption index: upper bound of the 68 % HPD interval,"index 0-1, higher = more corruption",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2x_corr_codehigh
+v2x_execorr_codelow,Executive corruption index: lower bound of the 68 % HPD interval,"index 0-1, higher = more corruption",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2x_execorr_codelow
+v2x_execorr_codehigh,Executive corruption index: upper bound of the 68 % HPD interval,"index 0-1, higher = more corruption",V-Dem Country-Year Dataset v16,CC BY-SA 4.0,v2x_execorr_codehigh
+finst_snr_v2excrptps,Within-country signal-to-noise ratio of v2excrptps,ratio,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"sd of the residual on (1, t), 1961-2023, over the mean half-width of the HPD interval"
+finst_snr_v2exthftps,Within-country signal-to-noise ratio of v2exthftps,ratio,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"sd of the residual on (1, t), 1961-2023, over the mean half-width of the HPD interval"
+finst_snr_v2clrspct,Within-country signal-to-noise ratio of v2clrspct,ratio,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"sd of the residual on (1, t), 1961-2023, over the mean half-width of the HPD interval"
+finst_snr_v2cltrnslw,Within-country signal-to-noise ratio of v2cltrnslw,ratio,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"sd of the residual on (1, t), 1961-2023, over the mean half-width of the HPD interval"
+finst_snr_v2svstterr,Within-country signal-to-noise ratio of v2svstterr,ratio,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"sd of the residual on (1, t), 1961-2023, over the mean half-width of the HPD interval"
+finst_snr_v2x_rule,Within-country signal-to-noise ratio of v2x_rule,ratio,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"sd of the residual on (1, t), 1961-2023, over the mean half-width of the HPD interval"
+finst_snr_v2x_corr,Within-country signal-to-noise ratio of v2x_corr,ratio,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"sd of the residual on (1, t), 1961-2023, over the mean half-width of the HPD interval"
+finst_snr_v2x_execorr,Within-country signal-to-noise ratio of v2x_execorr,ratio,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"sd of the residual on (1, t), 1961-2023, over the mean half-width of the HPD interval"
+z_v2x_pubcorr,v2x_pubcorr oriented towards worse quality and standardised within country,standard deviations,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"+(value - mean) / sd, mean and sd (divisor T - 1) over 1961-2023"
+z_v2excrptps,v2excrptps oriented towards worse quality and standardised within country,standard deviations,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"-(value - mean) / sd, mean and sd (divisor T - 1) over 1961-2023"
+z_v2exthftps,v2exthftps oriented towards worse quality and standardised within country,standard deviations,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"-(value - mean) / sd, mean and sd (divisor T - 1) over 1961-2023"
+z_v2clrspct,v2clrspct oriented towards worse quality and standardised within country,standard deviations,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"-(value - mean) / sd, mean and sd (divisor T - 1) over 1961-2023"
+z_v2cltrnslw,v2cltrnslw oriented towards worse quality and standardised within country,standard deviations,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"-(value - mean) / sd, mean and sd (divisor T - 1) over 1961-2023"
+z_v2svstterr,v2svstterr oriented towards worse quality and standardised within country,standard deviations,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"-(value - mean) / sd, mean and sd (divisor T - 1) over 1961-2023"
+z_v2x_rule,v2x_rule oriented towards worse quality and standardised within country,standard deviations,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"-(value - mean) / sd, mean and sd (divisor T - 1) over 1961-2023"
+z_v2x_corr,v2x_corr oriented towards worse quality and standardised within country,standard deviations,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"+(value - mean) / sd, mean and sd (divisor T - 1) over 1961-2023"
+z_v2x_execorr,v2x_execorr oriented towards worse quality and standardised within country,standard deviations,V-Dem Country-Year Dataset v16 (constructed),CC BY-SA 4.0,"+(value - mean) / sd, mean and sd (divisor T - 1) over 1961-2023"
+logit_se_mod,Logit of the modelled self-employment share (proxy for informality),log-odds,"ILOSTAT, ILO modelled estimates (EMP_2EMP_SEX_STE_NB)",CC BY 4.0,ln(SE / (100 - SE))
+wgi_cc,Control of corruption,"estimate, about -2.5 to 2.5","Worldwide Governance Indicators, revision 2025",CC BY 4.0,descriptive validation only
+wdi_agri_land_pct,Agricultural land,% of land area,World Development Indicators (updated 8 Oct 2026),CC BY 4.0,AG.LND.AGRI.ZS
+wdi_trade_pct,Trade in goods and services,% of GDP,World Development Indicators (updated 8 Oct 2026),CC BY 4.0,NE.TRD.GNFS.ZS
+wdi_rents_pct,Total natural resource rents,% of GDP,World Development Indicators (updated 8 Oct 2026),CC BY 4.0,NY.GDP.TOTL.RT.ZS
+wdi_hydro_pct,Electricity from hydroelectric sources,% of total,World Development Indicators (updated 8 Oct 2026),CC BY 4.0,EG.ELC.HYRO.ZS
+wdi_va_agr_pct,"Agriculture, forestry and fishing, value added",% of GDP,World Development Indicators (updated 8 Oct 2026),CC BY 4.0,NV.AGR.TOTL.ZS
+r_ecu_escalon,Step dummy for the dollarisation of Ecuador from 2000 (S-R1),0/1,constructed,constructed,
+sv_ta,"Subwindow of the agricultural-land control, 1961-2023",0/1,constructed,constructed,1 if the year is in the subwindow and the economy has the control in every year of it
+sv_co,"Subwindow of the trade control, 1962-2023",0/1,constructed,constructed,same rule
+sv_rn,"Subwindow of the resource-rents control, 1970-2021",0/1,constructed,constructed,same rule
+sv_hi,"Subwindow of the hydroelectricity control, 1990-2023",0/1,constructed,constructed,same rule
+sv_va,"Subwindow of the agricultural value-added control, 1991-2023",0/1,constructed,constructed,same rule
+sv_svstterr,"Subwindow of v2svstterr, 1961-2023",0/1,constructed,constructed,same rule

@@ -1,0 +1,18 @@
+variable,label,unit,source,licence_of_source
+country_ISO3,ISO 3166-1 alpha-3 code,text,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+year,Year,year,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+flag,Publication and quality flag of the footprint accounts,text,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+pop_1000_persons,Population of the accounts,thousand persons,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+biocap_crop_gha,"Biocapacity, crop land",global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+biocap_grazing_gha,"Biocapacity, grazing land",global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+biocap_forest_gha,"Biocapacity, forest land",global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+biocap_fishing_gha,"Biocapacity, fishing land",global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+biocap_built_gha,"Biocapacity, built-up land",global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+biocap_total_gha,"Biocapacity, total",global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+efp_crop_gha,"Production footprint, crop",global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+efp_grazing_gha,"Production footprint, grazing",global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+efp_forest_gha,"Production footprint, forest",global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+efp_fishing_gha,"Production footprint, fishing",global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+efp_built_gha,"Production footprint, built-up land",global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+efp_carbon_gha,"Production footprint, carbon",global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0
+efp_total_gha,"Production footprint, total",global hectares,"National Ecological Footprint and Biocapacity Accounts, 2026 edition, v1.0 (national_data sheet)",CC BY-SA 4.0

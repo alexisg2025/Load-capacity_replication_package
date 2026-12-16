@@ -1,0 +1,58 @@
+Python 3.13.18; NumPy 2.5.3; SciPy 1.18.1
+     xtpcmg q=2 trend=1 rob=False kern=ba ctl=none: 3.33e-16
+     xtpcmg q=2 trend=1 rob=False kern=ba ctl=x2: 1.11e-16
+     xtpcmg q=2 trend=1 rob=False kern=qs ctl=none: 1.22e-15
+     xtpcmg q=2 trend=1 rob=False kern=qs ctl=x2: 7.77e-16
+     xtpcmg q=2 trend=1 rob=True kern=ba ctl=none: 3.33e-16
+     xtpcmg q=2 trend=1 rob=True kern=ba ctl=x2: 1.11e-16
+     xtpcmg q=2 trend=1 rob=True kern=qs ctl=none: 1.22e-15
+     xtpcmg q=2 trend=1 rob=True kern=qs ctl=x2: 7.77e-16
+     xtpcmg q=2 trend=2 rob=False kern=ba ctl=none: 5.55e-16
+     xtpcmg q=2 trend=2 rob=False kern=ba ctl=x2: 5.00e-16
+     xtpcmg q=2 trend=2 rob=False kern=qs ctl=none: 3.75e-16
+     xtpcmg q=2 trend=2 rob=False kern=qs ctl=x2: 3.33e-16
+     xtpcmg q=2 trend=2 rob=True kern=ba ctl=none: 5.55e-16
+     xtpcmg q=2 trend=2 rob=True kern=ba ctl=x2: 5.00e-16
+     xtpcmg q=2 trend=2 rob=True kern=qs ctl=none: 6.11e-16
+     xtpcmg q=2 trend=2 rob=True kern=qs ctl=x2: 3.33e-16
+     xtpcmg q=3 trend=1 rob=False kern=ba ctl=none: 1.01e-13
+     xtpcmg q=3 trend=1 rob=False kern=ba ctl=x2: 2.44e-14
+     xtpcmg q=3 trend=1 rob=False kern=qs ctl=none: 1.09e-13
+     xtpcmg q=3 trend=1 rob=False kern=qs ctl=x2: 4.46e-14
+     xtpcmg q=3 trend=1 rob=True kern=ba ctl=none: 1.01e-13
+     xtpcmg q=3 trend=1 rob=True kern=ba ctl=x2: 2.51e-14
+     xtpcmg q=3 trend=1 rob=True kern=qs ctl=none: 1.09e-13
+     xtpcmg q=3 trend=1 rob=True kern=qs ctl=x2: 4.46e-14
+     xtpcmg q=3 trend=2 rob=False kern=ba ctl=none: 3.86e-14
+     xtpcmg q=3 trend=2 rob=False kern=ba ctl=x2: 4.56e-14
+     xtpcmg q=3 trend=2 rob=False kern=qs ctl=none: 4.33e-14
+     xtpcmg q=3 trend=2 rob=False kern=qs ctl=x2: 4.79e-14
+     xtpcmg q=3 trend=2 rob=True kern=ba ctl=none: 3.86e-14
+     xtpcmg q=3 trend=2 rob=True kern=ba ctl=x2: 4.56e-14
+     xtpcmg q=3 trend=2 rob=True kern=qs ctl=none: 4.33e-14
+     xtpcmg q=3 trend=2 rob=True kern=qs ctl=x2: 4.79e-14
+OK  T1 xtpcmg (32 configurations), max rel. diff: 1.094e-13 (tol 1e-10)
+     ref FM kz=1 kw=0 det=ct steps=() M=4: 1.11e-12
+     ref FM kz=2 kw=0 det=ct steps=() M=4: 2.09e-12
+     ref FM kz=1 kw=0 det=c steps=() M=6: 1.00e-12
+     ref FM kz=0 kw=1 det=ct steps=() M=5: 2.60e-13
+     ref FM kz=1 kw=1 det=ct steps=(25,) M=5: 1.51e-12
+     ref FM kz=2 kw=0 det=ct steps=(30,) M=5: 2.31e-12
+OK  T2 full-regressor FM-OLS reference, max rel. diff: 2.311e-12 (tol 1e-09)
+OK  T3a noise-free DGP, |theta - truth|: 5.489e-12 (tol 1e-07)
+OK  T3b step collinear with intercept, max diff: 1.675e-10 (tol 1e-09)
+OK  T3c weights 1/N = group mean (robust=False): 0.000e+00 (tol 1e-15)
+OK  T3c weights 1/N = group mean (robust=True): 0.000e+00 (tol 1e-15)
+OK  T4a N_A = 1 equals country estimator (robust=False): 0.000e+00 (tol 1e-12)
+OK  T4a N_A = 1 equals country estimator (robust=True): 3.192e-16 (tol 1e-12)
+OK  T4b parallelogram identity of V_rob(w): 8.674e-19 (tol 1e-14)
+OK  T4c difference of block means: 0.000e+00 (tol 1e-14)
+OK  T5a balanced panel with explicit years: 0.000e+00 (tol 1e-15)
+OK  T5b unbalanced unit = country estimator on own sample: 0.000e+00 (tol 1e-15)
+OK  T5c unbalanced robust covariance, manual pair: 2.168e-19 (tol 1e-15)
+OK  T6a LM(5%) vs Fieller(90%) mismatches in 4000 draws: 0.000e+00 (tol 0e+00)
+OK  T6b Fieller set vs grid, draws with >2 mismatching points: 0.000e+00 (tol 0e+00)
+OK  T6c Fieller -> delta for small V (rel.): 1.494e-06 (tol 1e-04)
+OK  T7 HAC with M = 1 equals White sandwich: 0.000e+00 (tol 1e-15)
+OK  T8 monitoring partial sums with m = T: 2.637e-12 (tol 1e-09)
+ALL PASSED
