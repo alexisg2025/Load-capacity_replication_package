@@ -1,0 +1,29 @@
+{
+  "title": "What can the load capacity factor show about growth and sustainability? Replication package",
+  "version": "1.1",
+  "upload_type": "dataset",
+  "description": "Data, code and results that reproduce every table and figure of the article 'What can the load capacity factor show about growth and sustainability? A decomposition and a turning-point audit for Latin America and the Caribbean' and of its Supplementary File S1, from public data. Includes the minimal dataset, the code of every stage, the calibration files and seeds of the simulations, and the result tables.",
+  "creators": [
+    {
+      "name": "Gaona Albito, Alexis Polibio",
+      "affiliation": "Universidad Técnica Particular de Loja; Universidad Complutense de Madrid",
+      "orcid": "0000-0003-0223-7709"
+    },
+    {
+      "name": "Mena Trelles, Jimmy Bladimir",
+      "affiliation": "Universidad Estatal Amazónica"
+    }
+  ],
+  "keywords": [
+    "load capacity factor",
+    "ecological footprint",
+    "biocapacity",
+    "absolute decoupling",
+    "turning point",
+    "cointegrating polynomial regression",
+    "Andean Community"
+  ],
+  "license": "cc-by-sa-4.0",
+  "notes": "Code under the MIT licence (LICENSE); data and result tables under CC BY-SA 4.0 (LICENSE-DATA.md). The World Urbanization Prospects 2025 database is not redistributed.",
+  "access_right": "open"
+}
