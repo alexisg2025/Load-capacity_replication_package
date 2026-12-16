@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="668.00" viewBox="0 0 760 668.00" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="668.00" fill="#fcfcfb"/>
+<text x="16" y="28" font-size="15" font-weight="600" fill="#0b0b0b">Descomposición de la variación de ln LCF de producción, 1961–2023</text>
+<rect x="16.00" y="48.00" width="12" height="12" rx="2" fill="#2a78d6"/>
+<text x="36.00" y="58.00" font-size="12" fill="#52514e">Biocapacidad total (c_BC)</text>
+<rect x="219.00" y="48.00" width="12" height="12" rx="2" fill="#eb6834"/>
+<text x="239.00" y="58.00" font-size="12" fill="#52514e">Población (c_Pob)</text>
+<rect x="369.20" y="48.00" width="12" height="12" rx="2" fill="#1baf7a"/>
+<text x="389.20" y="58.00" font-size="12" fill="#52514e">Huella per cápita (c_EF)</text>
+<circle cx="571.60" cy="54.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="585.60" y="58.00" font-size="12" fill="#52514e">Δln LCF</text>
+<line x1="150.00" y1="86" x2="150.00" y2="584.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="150.00" y="600.00" font-size="11" fill="#52514e" text-anchor="middle">−2,00</text>
+<line x1="232.86" y1="86" x2="232.86" y2="584.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="232.86" y="600.00" font-size="11" fill="#52514e" text-anchor="middle">−1,50</text>
+<line x1="315.71" y1="86" x2="315.71" y2="584.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="315.71" y="600.00" font-size="11" fill="#52514e" text-anchor="middle">−1,00</text>
+<line x1="398.57" y1="86" x2="398.57" y2="584.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="398.57" y="600.00" font-size="11" fill="#52514e" text-anchor="middle">−0,50</text>
+<line x1="481.43" y1="86" x2="481.43" y2="584.00" stroke="#0b0b0b" stroke-width="1"/>
+<text x="481.43" y="600.00" font-size="11" fill="#52514e" text-anchor="middle">0,00</text>
+<line x1="564.29" y1="86" x2="564.29" y2="584.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="564.29" y="600.00" font-size="11" fill="#52514e" text-anchor="middle">0,50</text>
+<line x1="647.14" y1="86" x2="647.14" y2="584.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="647.14" y="600.00" font-size="11" fill="#52514e" text-anchor="middle">1,00</text>
+<line x1="730.00" y1="86" x2="730.00" y2="584.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="730.00" y="600.00" font-size="11" fill="#52514e" text-anchor="middle">1,50</text>
+<text x="440.00" y="618.00" font-size="12" fill="#52514e" text-anchor="middle">Contribución a Δln LCF (variación logarítmica)</text>
+<text x="16" y="107.00" font-size="12" font-weight="600" fill="#52514e">CAN</text>
+<text x="142" y="107.00" font-size="12" fill="#0b0b0b" text-anchor="end">BOL</text>
+<rect x="459.41" y="96.00" width="22.02" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>BOL: c_BC = −0,1329</title></rect>
+<rect x="264.59" y="96.00" width="194.82" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>BOL: c_Pob = −1,1757</title></rect>
+<rect x="196.09" y="96.00" width="68.49" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>BOL: c_EF = −0,4133</title></rect>
+<circle cx="196.09" cy="103.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>BOL: Δln LCF = −1,7218</title></circle>
+<text x="142" y="129.00" font-size="12" fill="#0b0b0b" text-anchor="end">COL</text>
+<rect x="463.29" y="118.00" width="18.14" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>COL: c_BC = −0,1094</title></rect>
+<rect x="267.94" y="118.00" width="195.36" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>COL: c_Pob = −1,1789</title></rect>
+<rect x="481.43" y="118.00" width="58.01" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>COL: c_EF = 0,3500</title></rect>
+<circle cx="325.94" cy="125.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>COL: Δln LCF = −0,9383</title></circle>
+<text x="142" y="151.00" font-size="12" fill="#0b0b0b" text-anchor="end">ECU</text>
+<rect x="462.54" y="140.00" width="18.89" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>ECU: c_BC = −0,1140</title></rect>
+<rect x="240.98" y="140.00" width="221.55" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>ECU: c_Pob = −1,3370</title></rect>
+<rect x="188.81" y="140.00" width="52.17" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>ECU: c_EF = −0,3148</title></rect>
+<circle cx="188.81" cy="147.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>ECU: Δln LCF = −1,7658</title></circle>
+<text x="142" y="173.00" font-size="12" fill="#0b0b0b" text-anchor="end">PER</text>
+<rect x="481.43" y="162.00" width="10.74" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>PER: c_BC = 0,0648</title></rect>
+<rect x="287.08" y="162.00" width="194.35" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>PER: c_Pob = −1,1728</title></rect>
+<rect x="492.17" y="162.00" width="30.05" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>PER: c_EF = 0,1813</title></rect>
+<circle cx="327.86" cy="169.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>PER: Δln LCF = −0,9267</title></circle>
+<text x="16" y="205.00" font-size="12" font-weight="600" fill="#52514e">Contraste</text>
+<line x1="16" y1="185.00" x2="730" y2="185.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="142" y="205.00" font-size="12" fill="#0b0b0b" text-anchor="end">CHL</text>
+<rect x="481.43" y="194.00" width="24.59" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>CHL: c_BC = 0,1484</title></rect>
+<rect x="339.03" y="194.00" width="142.40" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>CHL: c_Pob = −0,8593</title></rect>
+<rect x="247.22" y="194.00" width="91.81" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>CHL: c_EF = −0,5540</title></rect>
+<circle cx="271.81" cy="201.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>CHL: Δln LCF = −1,2649</title></circle>
+<text x="16" y="237.00" font-size="12" font-weight="600" fill="#52514e">Comparador</text>
+<line x1="16" y1="217.00" x2="730" y2="217.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="142" y="237.00" font-size="12" fill="#0b0b0b" text-anchor="end">MEX</text>
+<rect x="481.43" y="226.00" width="15.98" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>MEX: c_BC = 0,0965</title></rect>
+<rect x="277.46" y="226.00" width="203.97" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>MEX: c_Pob = −1,2308</title></rect>
+<rect x="275.32" y="226.00" width="2.14" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>MEX: c_EF = −0,0129</title></rect>
+<circle cx="291.30" cy="233.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>MEX: Δln LCF = −1,1473</title></circle>
+<text x="16" y="269.00" font-size="12" font-weight="600" fill="#52514e">Resto</text>
+<line x1="16" y1="249.00" x2="730" y2="249.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="142" y="269.00" font-size="12" fill="#0b0b0b" text-anchor="end">ARG</text>
+<rect x="481.43" y="258.00" width="8.98" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>ARG: c_BC = 0,0542</title></rect>
+<rect x="350.99" y="258.00" width="130.44" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>ARG: c_Pob = −0,7872</title></rect>
+<rect x="490.41" y="258.00" width="24.35" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>ARG: c_EF = 0,1470</title></rect>
+<circle cx="384.32" cy="265.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>ARG: Δln LCF = −0,5860</title></circle>
+<text x="142" y="291.00" font-size="12" fill="#0b0b0b" text-anchor="end">BRA</text>
+<rect x="470.37" y="280.00" width="11.06" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>BRA: c_BC = −0,0667</title></rect>
+<rect x="297.98" y="280.00" width="172.39" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>BRA: c_Pob = −1,0403</title></rect>
+<rect x="237.01" y="280.00" width="60.97" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>BRA: c_EF = −0,3679</title></rect>
+<circle cx="237.01" cy="287.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>BRA: Δln LCF = −1,4749</title></circle>
+<text x="142" y="313.00" font-size="12" fill="#0b0b0b" text-anchor="end">BRB</text>
+<rect x="481.43" y="302.00" width="39.48" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>BRB: c_BC = 0,2382</title></rect>
+<rect x="449.71" y="302.00" width="31.72" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>BRB: c_Pob = −0,1914</title></rect>
+<rect x="307.20" y="302.00" width="142.51" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>BRB: c_EF = −0,8600</title></rect>
+<circle cx="346.68" cy="309.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>BRB: Δln LCF = −0,8132</title></circle>
+<text x="142" y="335.00" font-size="12" fill="#0b0b0b" text-anchor="end">CRI</text>
+<rect x="444.61" y="324.00" width="36.82" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>CRI: c_BC = −0,2222</title></rect>
+<rect x="227.57" y="324.00" width="217.04" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>CRI: c_Pob = −1,3097</title></rect>
+<rect x="481.43" y="324.00" width="58.28" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>CRI: c_EF = 0,3517</title></rect>
+<circle cx="285.85" cy="331.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>CRI: Δln LCF = −1,1802</title></circle>
+<text x="142" y="357.00" font-size="12" fill="#0b0b0b" text-anchor="end">DOM</text>
+<rect x="481.43" y="346.00" width="114.76" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>DOM: c_BC = 0,6925</title></rect>
+<rect x="280.63" y="346.00" width="200.80" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>DOM: c_Pob = −1,2117</title></rect>
+<rect x="190.64" y="346.00" width="89.99" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>DOM: c_EF = −0,5431</title></rect>
+<circle cx="305.40" cy="353.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>DOM: Δln LCF = −1,0623</title></circle>
+<text x="142" y="379.00" font-size="12" fill="#0b0b0b" text-anchor="end">GTM</text>
+<rect x="481.43" y="368.00" width="60.71" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>GTM: c_BC = 0,3664</title></rect>
+<rect x="238.58" y="368.00" width="242.85" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>GTM: c_Pob = −1,4655</title></rect>
+<rect x="222.06" y="368.00" width="16.51" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>GTM: c_EF = −0,0996</title></rect>
+<circle cx="282.77" cy="375.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>GTM: Δln LCF = −1,1988</title></circle>
+<text x="142" y="401.00" font-size="12" fill="#0b0b0b" text-anchor="end">GUY</text>
+<rect x="455.70" y="390.00" width="25.73" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>GUY: c_BC = −0,1553</title></rect>
+<rect x="397.77" y="390.00" width="57.93" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>GUY: c_Pob = −0,3496</title></rect>
+<rect x="311.26" y="390.00" width="86.51" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>GUY: c_EF = −0,5220</title></rect>
+<circle cx="311.26" cy="397.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>GUY: Δln LCF = −1,0269</title></circle>
+<text x="142" y="423.00" font-size="12" fill="#0b0b0b" text-anchor="end">HND</text>
+<rect x="481.43" y="412.00" width="14.63" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>HND: c_BC = 0,0883</title></rect>
+<rect x="214.12" y="412.00" width="267.31" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>HND: c_Pob = −1,6131</title></rect>
+<rect x="496.05" y="412.00" width="158.93" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>HND: c_EF = 0,9591</title></rect>
+<circle cx="387.68" cy="419.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>HND: Δln LCF = −0,5657</title></circle>
+<text x="142" y="445.00" font-size="12" fill="#0b0b0b" text-anchor="end">HTI</text>
+<rect x="481.43" y="434.00" width="61.72" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>HTI: c_BC = 0,3725</title></rect>
+<rect x="301.49" y="434.00" width="179.94" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>HTI: c_Pob = −1,0858</title></rect>
+<rect x="543.15" y="434.00" width="83.34" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>HTI: c_EF = 0,5029</title></rect>
+<circle cx="446.55" cy="441.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>HTI: Δln LCF = −0,2105</title></circle>
+<text x="142" y="467.00" font-size="12" fill="#0b0b0b" text-anchor="end">NIC</text>
+<rect x="398.32" y="456.00" width="83.11" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>NIC: c_BC = −0,5015</title></rect>
+<rect x="180.81" y="456.00" width="217.51" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>NIC: c_Pob = −1,3126</title></rect>
+<rect x="481.43" y="456.00" width="73.20" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>NIC: c_EF = 0,4417</title></rect>
+<circle cx="254.00" cy="463.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>NIC: Δln LCF = −1,3724</title></circle>
+<text x="142" y="489.00" font-size="12" fill="#0b0b0b" text-anchor="end">PAN</text>
+<rect x="444.67" y="478.00" width="36.76" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>PAN: c_BC = −0,2218</title></rect>
+<rect x="221.53" y="478.00" width="223.14" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>PAN: c_Pob = −1,3466</title></rect>
+<rect x="205.59" y="478.00" width="15.94" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>PAN: c_EF = −0,0962</title></rect>
+<circle cx="205.59" cy="485.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>PAN: Δln LCF = −1,6646</title></circle>
+<text x="142" y="511.00" font-size="12" fill="#0b0b0b" text-anchor="end">PRY</text>
+<rect x="394.45" y="500.00" width="86.98" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>PRY: c_BC = −0,5249</title></rect>
+<rect x="184.45" y="500.00" width="210.00" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>PRY: c_Pob = −1,2672</title></rect>
+<rect x="166.78" y="500.00" width="17.67" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>PRY: c_EF = −0,1066</title></rect>
+<circle cx="166.78" cy="507.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>PRY: Δln LCF = −1,8987</title></circle>
+<text x="142" y="533.00" font-size="12" fill="#0b0b0b" text-anchor="end">SUR</text>
+<rect x="472.99" y="522.00" width="8.44" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>SUR: c_BC = −0,0510</title></rect>
+<rect x="334.57" y="522.00" width="138.41" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>SUR: c_Pob = −0,8352</title></rect>
+<rect x="260.78" y="522.00" width="73.80" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>SUR: c_EF = −0,4453</title></rect>
+<circle cx="260.78" cy="529.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>SUR: Δln LCF = −1,3315</title></circle>
+<text x="142" y="555.00" font-size="12" fill="#0b0b0b" text-anchor="end">TTO</text>
+<rect x="470.91" y="544.00" width="10.52" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>TTO: c_BC = −0,0635</title></rect>
+<rect x="379.01" y="544.00" width="91.90" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>TTO: c_Pob = −0,5546</title></rect>
+<rect x="177.92" y="544.00" width="201.09" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>TTO: c_EF = −1,2135</title></rect>
+<circle cx="177.92" cy="551.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>TTO: Δln LCF = −1,8315</title></circle>
+<text x="142" y="577.00" font-size="12" fill="#0b0b0b" text-anchor="end">URY</text>
+<rect x="481.43" y="566.00" width="4.00" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>URY: c_BC = 0,0242</title></rect>
+<rect x="435.12" y="566.00" width="46.31" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>URY: c_Pob = −0,2795</title></rect>
+<rect x="375.99" y="566.00" width="59.13" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>URY: c_EF = −0,3568</title></rect>
+<circle cx="379.99" cy="573.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>URY: Δln LCF = −0,6121</title></circle>
+<text x="16" y="640.00" font-size="11" fill="#52514e">Contribuciones contables a la variación de ln LCF entre los años extremos; no son efectos causales.</text>
+<text x="16" y="656.00" font-size="11" fill="#52514e">Fuente: cuentas de huella ed. 2026 v1.0 (York/FoDaFo) y población de WPP 2024. Cálculo propio; identidad exacta.</text>
+</svg>

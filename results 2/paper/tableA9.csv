@@ -1,0 +1,10 @@
+Design,Maximum size,Median size,Cells above 0.06,Cells
+"AR(2), first design",0.044,0.030,0,61
+"AR(2), second design",0.024,0.005,0,85
+"ARMA(1,1), first design",0.014,0.006,0,60
+"ARMA(1,1), second design",0.058,0.011,0,84
+Level break,0.012,0.001,0,84
+Slope break,0.022,0.002,0,84
+Bootstrap draws of ρ,0.035,0.005,0,90
+ρ = 0.95,0.068,0.043,2,63
+ρ = 0.975,0.083,0.054,22,65

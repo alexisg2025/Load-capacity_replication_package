@@ -1,0 +1,22 @@
+Code,"c, IM-OLS",Rejects,"c, two-step",Rejects,"c, quadratic trend",Rejects
+ARG,5.38,no,6.96,no,5.27,no
+BOL,6.27,no,8.87,no,7.25,no
+BRA,6.96,no,10.49,no,5.70,no
+BRB,5.36,no,7.30,no,5.01,no
+CHL,7.02,no,9.91,no,6.80,no
+COL,7.64,no,11.07,no,5.95,no
+CRI,7.70,yes,11.63,yes,5.69,no
+DOM,6.76,no,6.06,no,5.70,no
+ECU,6.79,no,9.69,no,5.61,no
+GTM,7.29,no,10.57,no,7.80,no
+GUY,6.30,no,8.73,no,5.43,no
+HND,7.35,no,10.78,no,5.76,no
+HTI,6.42,no,7.82,no,6.05,no
+MEX,6.49,no,9.24,no,5.56,no
+NIC,5.12,no,6.77,no,5.22,no
+PAN,7.06,no,10.24,no,5.82,no
+PER,5.69,no,7.95,no,5.39,no
+PRY,7.73,no,11.17,no,6.00,no
+SUR,5.40,no,7.41,no,5.22,no
+TTO,5.93,no,8.33,no,5.29,no
+URY,6.45,no,9.17,no,5.52,no

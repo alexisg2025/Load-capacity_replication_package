@@ -1,0 +1,94 @@
+unidad,tipo,espec,T,b1,b2,ln_y_giro,y_giro_usd,giro_dentro,t_xmin,t_xmax,LM_1645_rechaza,fieller90_1645,fieller_lo,fieller_hi,C_T,C_T_rechaza,P_u,P_u_rechaza,rho_hat,M
+BOL,pais,A,63,-0.524925,0.007899,33.2283,>1e7,False,-2.15,-3.17,False,dos semirrectas,"(-inf, 8.184]","[9.961, inf)",0.0415,False,18.66,False,0.113,8
+BOL,pais,S-V4,59,-0.145063,-0.010292,-7.0475,0,False,-1.60,-2.80,False,dos semirrectas,"(-inf, 8.489]","[9.858, inf)",0.0446,False,14.32,False,0.120,9
+BOL,pais,S-D1,63,-13.537135,0.672277,10.0681,23579,False,-8.20,-4.02,False,intervalo,9.639,11.873,0.0558,False,4.81,False,0.592,9
+COL,pais,A,63,-8.018953,0.413488,9.6967,16264,True,-5.69,0.68,False,intervalo,9.412,10.018,0.1052,True,17.91,False,0.765,16
+COL,pais,S-V4,59,-9.867665,0.516113,9.5596,14180,True,-10.43,2.44,True,intervalo,9.430,9.693,0.0509,False,43.12,False,0.318,7
+COL,pais,S-D1,63,-8.242834,0.412384,9.9941,21898,False,-28.96,-3.04,False,intervalo,9.893,10.123,0.3051,True,14.56,False,0.586,38
+ECU,pais,A,63,-14.374716,0.754126,9.5307,13776,True,-7.15,0.30,False,intervalo,9.357,9.801,0.0851,False,29.73,False,0.612,9
+ECU,pais,S-V4,59,-13.317712,0.694333,9.5903,14622,False,-8.56,-0.27,False,intervalo,9.425,9.843,0.0500,False,35.13,False,0.518,8
+ECU,pais,S-D1,63,-13.376837,0.620882,10.7724,47688,False,-6.82,-4.45,False,intervalo,9.957,130.856,0.1502,False,7.50,False,0.170,17
+PER,pais,A,63,1.961627,-0.116737,8.4019,4456,False,-0.42,-1.63,False,dos semirrectas,"(-inf, 9.012]","[9.643, inf)",0.0584,False,26.26,False,0.184,8
+PER,pais,S-V4,59,4.021635,-0.230401,8.7275,6170,True,0.00,-2.23,False,dos semirrectas,"(-inf, 9.026]","[10.373, inf)",0.0654,False,25.47,False,0.283,7
+PER,pais,S-D1,63,7.981827,-0.463355,8.6131,5503,False,-0.18,-1.88,False,dos semirrectas,"(-inf, 9.052]","[9.793, inf)",0.1038,False,5.04,False,0.458,16
+CHL,pais,A,63,-13.346264,0.686347,9.7227,16692,True,-6.02,5.69,True,intervalo,9.558,9.875,0.0807,False,17.17,False,0.225,7
+CHL,pais,S-V4,59,-10.030149,0.531099,9.4428,12617,True,-3.40,7.91,True,intervalo,9.211,9.623,0.0498,False,20.60,False,0.118,5
+CHL,pais,S-D1,63,-17.066794,0.840733,10.1499,25590,True,-21.95,2.62,True,intervalo,10.084,10.234,0.1325,False,7.99,False,-0.051,9
+MEX,pais,A,63,1.187099,-0.122865,4.8309,125,False,-6.45,-4.75,False,dos semirrectas,"(-inf, 8.263]","[11.796, inf)",0.1042,True,11.33,False,0.651,14
+MEX,pais,S-V4,59,-5.363638,0.233598,11.4805,96809,False,-8.34,-2.90,False,dos semirrectas,"(-inf, 2.832]","[10.282, inf)",0.1110,True,11.97,False,0.554,11
+MEX,pais,S-D1,63,6.924038,-0.431057,8.0315,3076,False,-5.79,-10.99,False,intervalo,5.415,8.629,0.0980,False,8.78,False,0.638,12
+ARG,pais,A,63,-15.450122,0.763731,10.1149,24708,True,-3.52,1.53,False,intervalo,10.014,10.315,0.1214,True,21.16,False,0.730,9
+ARG,pais,S-V4,59,-15.951389,0.788039,10.1209,24858,True,-5.06,2.06,True,intervalo,10.046,10.240,0.0970,True,28.19,False,0.483,6
+ARG,pais,S-D1,63,-12.202636,0.573910,10.6311,41404,False,-2.23,-1.06,False,dos semirrectas,"(-inf, 9.214]","[10.218, inf)",0.1288,False,6.36,False,0.834,13
+BRA,pais,A,63,-2.232897,0.091972,12.1391,187036,False,-16.83,-4.46,False,intervalo,10.661,27.431,0.0594,False,13.60,False,0.489,9
+BRA,pais,S-V4,59,-2.351293,0.099429,11.8240,136487,False,-15.98,-3.94,False,intervalo,10.521,21.630,0.0635,False,12.55,False,0.554,9
+BRA,pais,S-D1,63,4.384690,-0.288913,7.5883,1975,False,-7.54,-12.08,False,intervalo,6.510,8.046,0.0707,False,3.36,False,0.668,11
+BRB,pais,A,63,12.134448,-0.685326,8.8530,6996,False,-1.08,-5.23,False,intervalo,7.614,9.140,0.0671,False,30.24,False,0.500,7
+BRB,pais,S-V4,59,7.733179,-0.445268,8.6837,5906,False,-1.52,-3.88,False,intervalo,1.826,9.086,0.0651,False,34.07,False,0.451,5
+BRB,pais,S-D1,63,17.590125,-0.981285,8.9628,7807,False,-0.71,-7.93,False,intervalo,8.434,9.165,0.1084,False,22.15,False,0.484,7
+CRI,pais,A,63,-18.243065,0.948663,9.6151,14990,True,-18.65,12.77,True,intervalo,9.557,9.674,0.1362,True,18.30,False,0.241,8
+CRI,pais,S-V4,59,-18.925415,0.985609,9.6009,14778,True,-21.51,12.72,True,intervalo,9.552,9.651,0.1189,True,21.09,False,0.358,9
+CRI,pais,S-D1,63,-18.885587,0.950700,9.9325,20588,True,-16.45,2.56,True,intervalo,9.829,10.074,0.0918,False,12.82,False,0.198,12
+DOM,pais,A,63,-4.382309,0.241779,9.0626,8627,True,-2.50,2.89,True,intervalo,8.511,9.580,0.0612,False,17.03,False,0.118,11
+DOM,pais,S-V4,59,-4.396596,0.244116,9.0051,8145,True,-2.29,2.57,True,intervalo,8.434,9.561,0.0698,False,17.54,False,0.168,12
+DOM,pais,S-D1,63,-5.228835,0.255737,10.2231,27532,False,-7.27,-0.59,False,intervalo,9.842,11.178,0.0943,False,12.03,False,0.193,13
+GTM,pais,A,63,-3.018537,0.139802,10.7958,48814,False,-2.97,-1.41,False,dos semirrectas,"(-inf, 7.914]","[9.355, inf)",0.0735,False,19.17,False,0.144,14
+GTM,pais,S-V4,59,0.851527,-0.078451,5.4271,227,False,-2.10,-1.92,False,dos semirrectas,"(-inf, 8.470]","[9.459, inf)",0.0790,False,18.65,False,0.221,14
+GTM,pais,S-D1,63,18.176997,-1.125232,8.0770,3220,False,-2.27,-5.74,False,intervalo,3.307,8.497,0.4188,True,3.63,False,0.031,34
+GUY,pais,A,63,-3.979701,0.191062,10.4147,33346,True,-5.75,1.37,False,intervalo,10.154,10.927,0.0691,False,21.76,False,0.643,7
+GUY,pais,S-V4,59,-9.815070,0.516275,9.5057,13436,False,-6.55,-0.01,False,intervalo,9.293,10.067,0.0696,False,17.82,False,0.613,7
+GUY,pais,S-D1,63,-4.853789,0.234011,10.3709,31916,True,-12.20,2.01,True,intervalo,10.167,10.701,0.0804,False,20.58,False,0.557,7
+HND,pais,A,63,0.530267,-0.037732,7.0267,1126,True,2.20,-5.39,False,intervalo,6.481,7.336,0.0571,False,39.37,False,0.370,8
+HND,pais,S-V4,59,0.635598,-0.044243,7.1831,1317,True,3.13,-6.82,False,intervalo,6.826,7.413,0.0555,False,30.81,False,0.462,10
+HND,pais,S-D1,63,0.265185,-0.028938,4.5820,98,False,-1.14,-3.92,False,dos semirrectas,"(-inf, 6.409]","[13.856, inf)",0.0804,False,5.51,False,0.272,14
+HTI,pais,A,63,-2.862688,0.172935,8.2768,3931,True,-0.70,0.64,False,recta real,,,0.0390,False,34.62,False,0.261,5
+HTI,pais,S-V4,59,-1.214378,0.073487,8.2626,3876,True,-0.28,0.29,False,recta real,,,0.0478,False,32.63,False,0.421,5
+HTI,pais,S-D1,63,24.667403,-1.470742,8.3860,4385,True,2.47,-0.84,False,dos semirrectas,"(-inf, -550.695]","[8.290, inf)",0.1519,False,4.74,False,0.283,12
+NIC,pais,A,63,2.311157,-0.134641,8.5827,5338,True,0.39,-0.69,False,recta real,,,0.1226,True,4.72,False,0.515,20
+NIC,pais,S-V4,59,3.145527,-0.184739,8.5134,4981,True,0.48,-1.23,False,recta real,,,0.1281,True,4.23,False,0.626,19
+NIC,pais,S-D1,63,-42.578433,2.330207,9.1362,9285,True,-2.42,0.06,False,dos semirrectas,"(-inf, 6.912]","[8.849, inf)",0.6007,True,0.08,False,0.199,31
+PAN,pais,A,63,-5.204091,0.246978,10.5356,37630,False,-4.38,-0.21,False,intervalo,10.206,11.128,0.0350,False,30.63,False,0.576,9
+PAN,pais,S-V4,59,-5.156828,0.244522,10.5447,37977,False,-4.00,-0.55,False,intervalo,10.187,11.320,0.0359,False,31.25,False,0.594,9
+PAN,pais,S-D1,63,-9.702514,0.453953,10.6867,43769,False,-17.72,-1.85,False,intervalo,10.506,10.951,0.1834,False,12.87,False,-0.013,12
+PRY,pais,A,63,2.101886,-0.178501,5.8876,361,False,-4.15,-4.19,False,dos semirrectas,"(-inf, 7.493]","[22.139, inf)",0.3615,True,3.80,False,0.343,22
+PRY,pais,S-V4,59,-2.601967,0.126317,10.2994,29714,False,-2.70,-0.60,False,dos semirrectas,"(-inf, 6.069]","[9.108, inf)",0.2790,True,4.65,False,0.382,16
+PRY,pais,S-D1,63,5.324864,-0.370723,7.1817,1315,False,-4.93,-8.34,False,intervalo,4.925,7.798,0.3485,True,1.97,False,0.167,32
+SUR,pais,A,63,27.400180,-1.502010,9.1212,9147,False,-0.61,-3.75,False,intervalo,5.665,9.406,0.0522,False,16.92,False,-0.014,14
+SUR,pais,S-V4,59,-17.161844,0.828283,10.3599,31568,False,-3.38,-0.72,False,dos semirrectas,"(-inf, 5.418]","[9.950, inf)",0.0619,False,25.19,False,0.336,9
+SUR,pais,S-D1,63,55.205874,-2.978489,9.2674,10588,True,0.03,-8.09,False,intervalo,9.048,9.380,0.3423,True,11.03,False,-0.059,21
+TTO,pais,A,63,-2.195810,0.076548,14.3428,1694305,False,-1.70,-1.80,False,dos semirrectas,"(-inf, 9.106]","[10.581, inf)",0.0834,False,48.81,False,0.300,4
+TTO,pais,S-V4,59,-3.550209,0.148358,11.9650,157161,False,-1.80,-1.28,False,dos semirrectas,"(-inf, 9.006]","[10.402, inf)",0.0619,False,51.84,False,0.254,4
+TTO,pais,S-D1,63,-15.466387,0.703439,10.9934,59481,False,-4.06,-1.10,False,dos semirrectas,"(-inf, -28.298]","[10.405, inf)",0.1360,False,35.99,False,0.564,7
+URY,pais,A,63,1.734334,-0.102397,8.4687,4763,False,-0.95,-3.85,False,dos semirrectas,"(-inf, 9.540]","[12.588, inf)",0.0529,False,33.05,False,0.493,7
+URY,pais,S-V4,59,0.263016,-0.030031,4.3790,80,False,-1.60,-3.55,False,dos semirrectas,"(-inf, 9.306]","[11.091, inf)",0.0537,False,26.44,False,0.483,8
+URY,pais,S-D1,63,-1.295103,0.040752,15.8900,7960110,False,-4.80,-3.89,False,dos semirrectas,"(-inf, 7.908]","[10.970, inf)",0.0591,False,27.09,False,0.493,9
+CAN,bloque,A,,-5.239242,0.264694,9.8968,19866,False,-9.81,-0.60,False,intervalo,9.718,10.188,,,,,,
+CAN,bloque,S-V4,,-4.827201,0.242438,9.9555,21068,False,-8.49,-1.32,False,intervalo,9.724,10.420,,,,,,
+CAN,bloque,S-D1,,-6.793745,0.310547,10.9383,56294,False,-6.50,-3.00,False,intervalo,10.093,24.624,,,,,,
+CHL,"bloque (N = 1, covarianza robusta)",A,,-13.346264,0.686347,9.7227,16692,True,-9.26,8.75,True,intervalo,9.618,9.822,,,,,,
+CHL,"bloque (N = 1, covarianza robusta)",S-V4,,-10.030149,0.531099,9.4428,12617,True,-5.49,12.78,True,intervalo,9.308,9.558,,,,,,
+CHL,"bloque (N = 1, covarianza robusta)",S-D1,,-17.066794,0.840733,10.1499,25590,True,-33.51,4.00,True,intervalo,10.105,10.202,,,,,,
+MEX,"bloque (N = 1, covarianza robusta)",A,,1.187099,-0.122865,4.8309,125,False,-6.98,-5.14,False,dos semirrectas,"(-inf, 8.192]","[12.108, inf)",,,,,,
+MEX,"bloque (N = 1, covarianza robusta)",S-V4,,-5.363638,0.233598,11.4805,96809,False,-8.71,-3.03,False,dos semirrectas,"(-inf, 1.435]","[10.304, inf)",,,,,,
+MEX,"bloque (N = 1, covarianza robusta)",S-D1,,6.924038,-0.431057,8.0315,3076,False,-10.15,-19.27,False,intervalo,7.169,8.439,,,,,,
+CAN6,bloque,A,,-5.519356,0.270377,10.2068,27087,True,-10.76,0.50,False,intervalo,9.997,10.574,,,,,,
+CAN6,bloque,S-V4,,-5.783765,0.289075,10.0039,22113,True,-10.28,1.48,False,intervalo,9.831,10.295,,,,,,
+CAN6,bloque,S-D1,,-6.219622,0.275311,11.2956,80470,False,-9.60,-2.13,False,intervalo,10.431,15.720,,,,,,
+resto,bloque,A,,-0.757130,0.015524,24.3856,>1e7,False,-1.47,-2.75,False,dos semirrectas,"(-inf, 6.585]","[11.616, inf)",,,,,,
+resto,bloque,S-V4,,-4.566409,0.218113,10.4680,35171,True,-5.72,0.19,False,intervalo,10.123,11.164,,,,,,
+resto,bloque,S-D1,,1.026790,-0.113441,4.5257,92,False,-0.43,-2.76,False,dos semirrectas,"(-inf, 7.660]","[13.398, inf)",,,,,,
+ALL21,bloque,A,,-2.117766,0.088339,11.9866,160584,False,-3.60,-1.80,False,intervalo,10.863,20.987,,,,,,
+ALL21,bloque,S-V4,,-4.914225,0.238388,10.3072,29947,True,-8.31,1.08,False,intervalo,10.074,10.670,,,,,,
+ALL21,bloque,S-D1,,-1.043613,-0.002369,-220.2697,0,False,-1.52,-2.68,False,dos semirrectas,"(-inf, 6.369]","[11.962, inf)",,,,,,
+resto-14,bloque,A,,-0.849087,0.019328,21.9650,>1e7,False,-2.76,-2.64,False,dos semirrectas,"(-inf, 6.568]","[11.514, inf)",,,,,,
+resto-14,bloque,S-V4,,-4.937981,0.236853,10.4241,33663,True,-7.08,0.35,False,intervalo,10.093,11.081,,,,,,
+resto-14,bloque,S-D1,,1.081191,-0.119477,4.5247,92,False,-2.18,-2.71,False,dos semirrectas,"(-inf, 7.678]","[13.242, inf)",,,,,,
+ALC-20,bloque,A,,-2.250167,0.094643,11.8877,145466,False,-5.20,-1.68,False,intervalo,10.820,19.731,,,,,,
+ALC-20,bloque,S-V4,,-5.191717,0.252520,10.2798,29139,True,-10.13,1.23,False,intervalo,10.053,10.630,,,,,,
+ALC-20,bloque,S-D1,,-1.109053,-0.001041,-532.9394,0,False,-3.63,-2.63,False,dos semirrectas,"(-inf, 6.382]","[11.904, inf)",,,,,,
+Q5 CAN-CHL,comparacion,A,,8.107022,-0.421653,Wald 39.55,p 0.0000,,,,,,,,,,,,,
+Q5 CAN-MEX,comparacion,A,,-6.426341,0.387559,Wald 86.73,p 0.0000,,,,,,,,,,,,,
+Q5 CAN-CHL,comparacion,S-V4,,5.202948,-0.288660,Wald 28.36,p 0.0000,,,,,,,,,,,,,
+Q5 CAN-MEX,comparacion,S-V4,,0.536437,0.008840,Wald 61.25,p 0.0000,,,,,,,,,,,,,
+Q5 CAN-CHL,comparacion,S-D1,,10.273049,-0.530186,Wald 63.98,p 0.0000,,,,,,,,,,,,,
+Q5 CAN-MEX,comparacion,S-D1,,-13.717783,0.741604,Wald 15.60,p 0.0004,,,,,,,,,,,,,

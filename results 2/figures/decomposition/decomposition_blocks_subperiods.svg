@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="452.00" viewBox="0 0 760 452.00" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="452.00" fill="#fcfcfb"/>
+<text x="16" y="28" font-size="15" font-weight="600" fill="#0b0b0b">Descomposición por bloque (media simple de las economías), producción</text>
+<rect x="16.00" y="48.00" width="12" height="12" rx="2" fill="#2a78d6"/>
+<text x="36.00" y="58.00" font-size="12" fill="#52514e">Biocapacidad total (c_BC)</text>
+<rect x="219.00" y="48.00" width="12" height="12" rx="2" fill="#eb6834"/>
+<text x="239.00" y="58.00" font-size="12" fill="#52514e">Población (c_Pob)</text>
+<rect x="369.20" y="48.00" width="12" height="12" rx="2" fill="#1baf7a"/>
+<text x="389.20" y="58.00" font-size="12" fill="#52514e">Huella per cápita (c_EF)</text>
+<circle cx="571.60" cy="54.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="585.60" y="58.00" font-size="12" fill="#52514e">Δln LCF</text>
+<line x1="150.00" y1="86" x2="150.00" y2="352.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="150.00" y="368.00" font-size="11" fill="#52514e" text-anchor="middle">−1,20</text>
+<line x1="232.86" y1="86" x2="232.86" y2="352.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="232.86" y="368.00" font-size="11" fill="#52514e" text-anchor="middle">−1,00</text>
+<line x1="315.71" y1="86" x2="315.71" y2="352.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="315.71" y="368.00" font-size="11" fill="#52514e" text-anchor="middle">−0,80</text>
+<line x1="398.57" y1="86" x2="398.57" y2="352.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="398.57" y="368.00" font-size="11" fill="#52514e" text-anchor="middle">−0,60</text>
+<line x1="481.43" y1="86" x2="481.43" y2="352.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="481.43" y="368.00" font-size="11" fill="#52514e" text-anchor="middle">−0,40</text>
+<line x1="564.29" y1="86" x2="564.29" y2="352.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="564.29" y="368.00" font-size="11" fill="#52514e" text-anchor="middle">−0,20</text>
+<line x1="647.14" y1="86" x2="647.14" y2="352.00" stroke="#0b0b0b" stroke-width="1"/>
+<text x="647.14" y="368.00" font-size="11" fill="#52514e" text-anchor="middle">0,00</text>
+<line x1="730.00" y1="86" x2="730.00" y2="352.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="730.00" y="368.00" font-size="11" fill="#52514e" text-anchor="middle">0,20</text>
+<text x="440.00" y="386.00" font-size="12" fill="#52514e" text-anchor="middle">Contribución media a Δln LCF (variación logarítmica)</text>
+<text x="16" y="107.00" font-size="12" font-weight="600" fill="#52514e">CAN</text>
+<text x="142" y="107.00" font-size="12" fill="#0b0b0b" text-anchor="end">1961–1990</text>
+<rect x="645.06" y="96.00" width="2.08" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>1961–1990: c_BC = −0,0050</title></rect>
+<rect x="347.29" y="96.00" width="297.78" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>1961–1990: c_Pob = −0,7188</title></rect>
+<rect x="647.14" y="96.00" width="33.41" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>1961–1990: c_EF = 0,0806</title></rect>
+<circle cx="380.69" cy="103.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>1961–1990: Δln LCF = −0,6432</title></circle>
+<text x="142" y="129.00" font-size="12" fill="#0b0b0b" text-anchor="end">1990–2023</text>
+<rect x="619.03" y="118.00" width="28.11" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>1990–2023: c_BC = −0,0679</title></rect>
+<rect x="413.00" y="118.00" width="206.03" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>1990–2023: c_Pob = −0,4973</title></rect>
+<rect x="359.21" y="118.00" width="53.79" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>1990–2023: c_EF = −0,1298</title></rect>
+<circle cx="359.21" cy="125.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>1990–2023: Δln LCF = −0,6950</title></circle>
+<text x="16" y="161.00" font-size="12" font-weight="600" fill="#52514e">CHL</text>
+<line x1="16" y1="141.00" x2="730" y2="141.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="142" y="161.00" font-size="12" fill="#0b0b0b" text-anchor="end">1961–1990</text>
+<rect x="647.14" y="150.00" width="25.86" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>1961–1990: c_BC = 0,0624</title></rect>
+<rect x="448.79" y="150.00" width="198.36" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>1961–1990: c_Pob = −0,4788</title></rect>
+<rect x="220.39" y="150.00" width="228.40" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>1961–1990: c_EF = −0,5513</title></rect>
+<circle cx="246.24" cy="157.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>1961–1990: Δln LCF = −0,9677</title></circle>
+<text x="142" y="183.00" font-size="12" fill="#0b0b0b" text-anchor="end">1990–2023</text>
+<rect x="647.14" y="172.00" width="35.63" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>1990–2023: c_BC = 0,0860</title></rect>
+<rect x="489.51" y="172.00" width="157.63" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>1990–2023: c_Pob = −0,3805</title></rect>
+<rect x="488.38" y="172.00" width="1.12" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>1990–2023: c_EF = −0,0027</title></rect>
+<circle cx="524.01" cy="179.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>1990–2023: Δln LCF = −0,2972</title></circle>
+<text x="16" y="215.00" font-size="12" font-weight="600" fill="#52514e">MEX</text>
+<line x1="16" y1="195.00" x2="730" y2="195.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="142" y="215.00" font-size="12" fill="#0b0b0b" text-anchor="end">1961–1990</text>
+<rect x="647.14" y="204.00" width="18.12" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>1961–1990: c_BC = 0,0437</title></rect>
+<rect x="323.18" y="204.00" width="323.96" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>1961–1990: c_Pob = −0,7820</title></rect>
+<rect x="279.35" y="204.00" width="43.83" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>1961–1990: c_EF = −0,1058</title></rect>
+<circle cx="297.47" cy="211.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>1961–1990: Δln LCF = −0,8440</title></circle>
+<text x="142" y="237.00" font-size="12" fill="#0b0b0b" text-anchor="end">1990–2023</text>
+<rect x="647.14" y="226.00" width="21.84" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>1990–2023: c_BC = 0,0527</title></rect>
+<rect x="461.19" y="226.00" width="185.96" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>1990–2023: c_Pob = −0,4489</title></rect>
+<rect x="668.98" y="226.00" width="38.47" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>1990–2023: c_EF = 0,0929</title></rect>
+<circle cx="521.49" cy="233.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>1990–2023: Δln LCF = −0,3033</title></circle>
+<text x="16" y="269.00" font-size="12" font-weight="600" fill="#52514e">resto</text>
+<line x1="16" y1="249.00" x2="730" y2="249.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="142" y="269.00" font-size="12" fill="#0b0b0b" text-anchor="end">1961–1990</text>
+<rect x="637.97" y="258.00" width="9.18" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>1961–1990: c_BC = −0,0221</title></rect>
+<rect x="402.13" y="258.00" width="235.83" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>1961–1990: c_Pob = −0,5693</title></rect>
+<rect x="400.25" y="258.00" width="1.89" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>1961–1990: c_EF = −0,0046</title></rect>
+<circle cx="400.25" cy="265.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>1961–1990: Δln LCF = −0,5960</title></circle>
+<text x="142" y="291.00" font-size="12" fill="#0b0b0b" text-anchor="end">1990–2023</text>
+<rect x="647.14" y="280.00" width="9.99" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>1990–2023: c_BC = 0,0241</title></rect>
+<rect x="478.36" y="280.00" width="168.78" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>1990–2023: c_Pob = −0,4074</title></rect>
+<rect x="419.24" y="280.00" width="59.12" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>1990–2023: c_EF = −0,1427</title></rect>
+<circle cx="429.23" cy="287.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>1990–2023: Δln LCF = −0,5260</title></circle>
+<text x="16" y="323.00" font-size="12" font-weight="600" fill="#52514e">ALC-21</text>
+<line x1="16" y1="303.00" x2="730" y2="303.00" stroke="#e4e3df" stroke-width="1"/>
+<text x="142" y="323.00" font-size="12" fill="#0b0b0b" text-anchor="end">1961–1990</text>
+<rect x="642.29" y="312.00" width="4.86" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>1961–1990: c_BC = −0,0117</title></rect>
+<rect x="392.24" y="312.00" width="250.04" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>1961–1990: c_Pob = −0,6036</title></rect>
+<rect x="384.29" y="312.00" width="7.95" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>1961–1990: c_EF = −0,0192</title></rect>
+<circle cx="384.29" cy="319.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>1961–1990: Δln LCF = −0,6345</title></circle>
+<text x="142" y="345.00" font-size="12" fill="#0b0b0b" text-anchor="end">1990–2023</text>
+<rect x="647.14" y="334.00" width="4.52" height="14" rx="1.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"><title>1990–2023: c_BC = 0,0109</title></rect>
+<rect x="470.98" y="334.00" width="176.16" height="14" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"><title>1990–2023: c_Pob = −0,4252</title></rect>
+<rect x="420.29" y="334.00" width="50.69" height="14" rx="1.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"><title>1990–2023: c_EF = −0,1224</title></rect>
+<circle cx="424.80" cy="341.00" r="4.5" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>1990–2023: Δln LCF = −0,5367</title></circle>
+<text x="16" y="408.00" font-size="11" fill="#52514e">Media simple de las contribuciones de cada economía del bloque (w = 1/N). Contribuciones contables a la</text>
+<text x="16" y="424.00" font-size="11" fill="#52514e">variación de ln LCF entre los años extremos; no son efectos causales.</text>
+<text x="16" y="440.00" font-size="11" fill="#52514e">Fuente: cuentas de huella ed. 2026 v1.0 (York/FoDaFo) y población de WPP 2024. Cálculo propio; identidad exacta.</text>
+</svg>

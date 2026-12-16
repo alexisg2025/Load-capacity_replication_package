@@ -1,0 +1,64 @@
+iso3,zona,K1,tamano_lm_cond_max,K2,cobertura_fieller_cond_min,lectura_lind_mehlum,lectura_fieller
+ARG,1,False,0.16363636363636364,False,0.6183574879227053,descriptiva,con advertencia (lectura de Z2)
+ARG,2,False,0.4644808743169399,,,descriptiva,con advertencia
+ARG,3,False,0.4277067921990585,,,descriptiva,descriptiva
+BOL,1,False,0.18981481481481483,False,0.6203703703703703,descriptiva,con advertencia (lectura de Z2)
+BOL,2,False,0.4954128440366973,,,descriptiva,con advertencia
+BOL,3,False,0.5348011363636364,,,descriptiva,descriptiva
+BRA,1,False,0.24701195219123506,False,0.5976095617529881,descriptiva,con advertencia (lectura de Z2)
+BRA,2,False,0.639080459770115,,,descriptiva,con advertencia
+BRA,3,False,0.5761209593326382,,,descriptiva,descriptiva
+BRB,1,False,0.17704918032786884,False,0.6852459016393443,descriptiva,con advertencia (lectura de Z2)
+BRB,2,False,0.3981042654028436,,,descriptiva,con advertencia
+BRB,3,False,0.4152892561983471,,,descriptiva,descriptiva
+CHL,1,False,0.200836820083682,False,0.6317829457364341,descriptiva,con advertencia (lectura de Z2)
+CHL,2,False,0.6108374384236454,,,descriptiva,con advertencia
+CHL,3,False,0.5878616796047988,,,descriptiva,descriptiva
+COL,1,False,0.22790697674418606,False,0.5652173913043478,descriptiva,con advertencia (lectura de Z2)
+COL,2,False,0.6521739130434783,,,descriptiva,con advertencia
+COL,3,False,0.6782925559604372,,,descriptiva,descriptiva
+CRI,1,False,0.6260869565217392,False,0.23478260869565218,descriptiva,con advertencia (lectura de Z2)
+CRI,2,False,0.6806526806526807,,,descriptiva,con advertencia
+CRI,3,False,0.692020879940343,,,descriptiva,descriptiva
+DOM,1,False,0.18777292576419213,False,0.6681222707423581,descriptiva,con advertencia (lectura de Z2)
+DOM,2,False,0.44223107569721115,,,descriptiva,con advertencia
+DOM,3,False,0.6139272913466461,,,descriptiva,descriptiva
+ECU,1,False,0.2191780821917808,False,0.6757990867579908,descriptiva,con advertencia (lectura de Z2)
+ECU,2,False,0.5664335664335665,,,descriptiva,con advertencia
+ECU,3,False,0.5226680562793121,,,descriptiva,descriptiva
+GTM,1,False,0.22167487684729065,False,0.5911330049261084,descriptiva,con advertencia (lectura de Z2)
+GTM,2,False,0.6555555555555556,,,descriptiva,con advertencia
+GTM,3,False,0.629883843717001,,,descriptiva,descriptiva
+GUY,1,False,0.17372881355932204,False,0.6016949152542372,descriptiva,con advertencia (lectura de Z2)
+GUY,2,False,0.5284552845528455,,,descriptiva,con advertencia
+GUY,3,False,0.5065070275897969,,,descriptiva,descriptiva
+HND,1,False,0.25,False,0.5707547169811321,descriptiva,con advertencia (lectura de Z2)
+HND,2,False,0.6490765171503958,,,descriptiva,con advertencia
+HND,3,False,0.6577361018084393,,,descriptiva,descriptiva
+HTI,1,False,0.19047619047619047,False,0.6363636363636364,descriptiva,con advertencia (lectura de Z2)
+HTI,2,False,0.4539877300613497,,,descriptiva,con advertencia
+HTI,3,False,0.48742138364779874,,,descriptiva,descriptiva
+MEX,1,False,0.21818181818181817,False,0.6468401486988847,descriptiva,con advertencia (lectura de Z2)
+MEX,2,False,0.5338345864661654,,,descriptiva,con advertencia
+MEX,3,False,0.5127537740760021,,,descriptiva,descriptiva
+NIC,1,False,0.18357487922705315,False,0.6183574879227053,descriptiva,con advertencia (lectura de Z2)
+NIC,2,False,0.424507658643326,,,descriptiva,con advertencia
+NIC,3,False,0.42767732962447846,,,descriptiva,descriptiva
+PAN,1,False,0.208955223880597,False,0.5956521739130435,descriptiva,con advertencia (lectura de Z2)
+PAN,2,False,0.6339066339066339,,,descriptiva,con advertencia
+PAN,3,False,0.6151685393258427,,,descriptiva,descriptiva
+PER,1,False,0.4645669291338583,False,0.2283464566929134,descriptiva,con advertencia (lectura de Z2)
+PER,2,False,0.4928571428571429,,,descriptiva,con advertencia
+PER,3,False,0.4479638009049774,,,descriptiva,descriptiva
+PRY,1,False,0.54,False,0.285,descriptiva,con advertencia (lectura de Z2)
+PRY,2,False,0.6221662468513854,,,descriptiva,con advertencia
+PRY,3,False,0.6533149171270718,,,descriptiva,descriptiva
+SUR,1,False,0.18157894736842106,False,0.6421052631578947,descriptiva,con advertencia (lectura de Z2)
+SUR,2,False,0.452991452991453,,,descriptiva,con advertencia
+SUR,3,False,0.4407806191117093,,,descriptiva,descriptiva
+TTO,1,False,0.17012448132780084,False,0.6680497925311203,descriptiva,con advertencia (lectura de Z2)
+TTO,2,False,0.3867924528301887,,,descriptiva,con advertencia
+TTO,3,False,0.4953271028037383,,,descriptiva,descriptiva
+URY,1,False,0.38613861386138615,False,0.3069306930693069,descriptiva,con advertencia (lectura de Z2)
+URY,2,False,0.5165094339622641,,,descriptiva,con advertencia
+URY,3,False,0.5407512402551382,,,descriptiva,descriptiva

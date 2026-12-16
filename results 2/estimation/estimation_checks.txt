@@ -1,0 +1,6 @@
+Checks of s07c_estimation.py
+V-a fieller_c y lm_c frente a fmols.fieller y lind_mehlum (c = 1,645), 21 paises: max|dif| 0.00e+00 y 0.00e+00
+V-b block_estimate frente a simcore_block.robust_block_cov, 6 vectores de pesos: coeficientes max|dif| 0.00e+00; covarianza max|dif| 1.77e-11, relativa 5.43e-12 (orden de suma distinto)
+V-c pu_var(start = 0) frente a fmols.pu_stat (serie sintetica, semilla 20261115): |dif| 0.00e+00
+V-d rho_hat frente a simcore_block.rho_hat, 21 paises: max|dif| 0.00e+00
+V-e y_1960 inexistente; fm_unit no lo usa: theta con y_1960 = NaN frente a y_1960 = 123: max|dif| 0.00e+00 (NaN inicial: True)

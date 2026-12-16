@@ -1,0 +1,39 @@
+quantity,values
+"Andean mean: Δln LCF, BC, population, per capita footprint (1961-2023)",-133.8160; -7.2877; -121.6079; -4.9204
+LAC-21 mean: BC (1961-2023),-0.0822
+Ecuador 1991-2022: fall of the LCF (points) and population share (%),70.9898; 71.8515
+"Andean mean, population: 1961-1990 and 1990-2023",-71.8774; -49.7305
+"Andean mean, per capita footprint: 1961-1990 and 1990-2023",8.0635; -12.9839
+"Andean mean, BC: 1961-1990 and 1990-2023",-0.5021; -6.7856
+Economies where population adds convexity; regional median contribution,19; 0.1650
+"Andean mean curvature: beta2, BC, population, per capita footprint",0.2647; -0.0855; 0.3886; -0.0384
+Consumption: economies with positive population contribution; economies,11; 12
+"Chile curvature: beta2, per capita footprint, population",0.6863; 0.5491; 0.1263
+Component equations rejecting at ciZ; component equations; footprint concave (no minimum),0; 42; 15
+Population term t > 1.645; after Holm; more than half of the curvature,17; 16; 13
+Colombia and Ecuador: population contribution and beta2,0.3538; 0.5052; 0.4135; 0.7541
+Direct regression: rejections of -1 on ln P; of 1 on ln BC,12; 13
+Corrected critical values: minimum and maximum (21 economies),5.3271; 9.8210
+Economies with a convex curve and vertex inside the range,8
+"Costa Rica: t(xmin), t(xmax), ciZ",-18.6472; 12.7682; 8.6502
+"Andean block: beta2, turning point (USD), t(xmax)",0.2647; 19866.3917; -0.5983
+CD statistic: LAC-21 and its bootstrap p; Andean Community and its bootstrap p,5.0838; 0.0001; -1.2560; 0.2673
+"Andean block, 1990 and 1991 windows: t(xmax)",2.0500; 2.2300
+Economies keeping the full-window reading: 1990 and 1991 windows,6; 7
+Costa Rica with a quadratic trend: beta2,-0.2699
+"Sign changes of beta2 with a quadratic trend; R2 of x^2 on {1, t, t^2}: min and max",9; 0.4727; 0.9774
+"Critical values, quadratic trend: min and max",5.0055; 7.7953
+"Costa Rica: corrected p, Holm p",0.0073; 0.1538
+"Critical values IM-OLS: min, max; two-step: min, max",5.1218; 7.7323; 6.0570; 11.6344
+"Size of ciZ: max without extreme rho; rho = 0.95; rho = 0.975; cells above 0.06; cells; max in CAN, CHL, MEX",0.0577; 0.0684; 0.0831; 24; 676; 0.0736
+Joint size in cells with fewer than 200 replications: max,0.0200
+ADF rejections of a unit root; smallest ADF p; signal of trend stationarity,0; 0.0906; 0
+Nominal Lind-Mehlum size at 1.645 (%): min and max,9.7500; 68.0500
+Nominal Fieller coverage: min and max,0.1864; 0.6421
+C_T with tabulated values: max size (%); economies above 10 %,33.6493; 19
+C_T corrected: power min and max (%),0.9500; 14.8500
+Minimum detectable depth delta50: min and max (21 economies),3.2049; 17.3990
+"Depth50 in log points: BOL, COL, ECU, PER",0.3112; 0.4733; 0.5230; 0.4260
+Corruption coefficient positive: BC equation; footprint equation,9; 10
+Ecuador corruption coefficient: BC and footprint equations,-0.1531; -0.1344
+Minimum coverage of the Fieller set at ciZ: min and max,0.7149; 0.9922

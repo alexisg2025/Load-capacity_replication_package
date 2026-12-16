@@ -1,0 +1,22 @@
+Code,ADF p,ADF rejects,KPSS p,KPSS rejects,Fourier ADF rejects,Fourier KPSS rejects,Signal of trend stationarity
+ARG,0.365,no,0.156,no,no,no,no
+BOL,0.439,no,0.046,yes,no,yes,no
+BRA,0.578,no,0.016,yes,no,yes,no
+BRB,0.190,no,0.003,yes,no,yes,no
+CHL,0.566,no,0.011,yes,no,no,no
+COL,0.407,no,0.104,no,yes,no,no
+CRI,0.701,no,0.029,yes,no,yes,no
+DOM,0.508,no,0.067,no,no,yes,no
+ECU,0.576,no,0.090,no,no,no,no
+GTM,0.347,no,0.119,no,no,yes,no
+GUY,1.000,no,0.003,yes,no,yes,no
+HND,0.273,no,0.064,no,no,yes,no
+HTI,0.642,no,0.105,no,no,yes,no
+MEX,0.543,no,0.003,yes,no,yes,no
+NIC,0.413,no,0.011,yes,no,yes,no
+PAN,0.747,no,0.009,yes,no,yes,no
+PER,0.880,no,0.008,yes,no,yes,no
+PRY,0.741,no,0.011,yes,no,yes,no
+SUR,0.394,no,0.090,no,yes,no,no
+TTO,0.143,no,0.123,no,no,yes,no
+URY,0.091,no,0.007,yes,yes,no,no

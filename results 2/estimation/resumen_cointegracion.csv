@@ -1,0 +1,4 @@
+espec,sustentada,no_concluyente,no_sustentada,C_T_rechazos_5,C_T_sobre_q99,holm
+A,0,15,6,6,2,"2 C_T por encima del cuantil 0,99: Holm no determinable con las tablas"
+S-V4,0,16,5,5,1,"1 C_T por encima del cuantil 0,99: Holm no determinable con las tablas"
+S-D1,0,16,5,5,2,"2 C_T por encima del cuantil 0,99: Holm no determinable con las tablas"
