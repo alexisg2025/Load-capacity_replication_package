@@ -1,6 +1,6 @@
 {
   "title": "What can the load capacity factor show about growth and sustainability? Replication package",
-  "version": "1.1",
+  "version": "1.1.1",
   "upload_type": "dataset",
   "description": "Data, code and results that reproduce every table and figure of the article 'What can the load capacity factor show about growth and sustainability? A decomposition and a turning-point audit for Latin America and the Caribbean' and of its Supplementary File S1, from public data. Includes the minimal dataset, the code of every stage, the calibration files and seeds of the simulations, and the result tables.",
   "creators": [

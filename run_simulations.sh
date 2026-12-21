@@ -46,7 +46,7 @@ run code/s04a_sim_block_cv.py run 1 $CAL/calibration.json work/block_D1 "$N"
 run code/s04a_sim_block_cv.py run 2 $CAL/calibration.json work/block_D2 "$N"
 run code/s04b_aggregate_block_cv.py work/block_D1 work/block_D2 $CAL/calibration.json results/zones/zone_map.json results/block_cv
 
-# 5. Country-level critical values c_iZ (confirmatory)
+# 5. Country-level critical values c_iZ (main tests)
 for S in E C R; do
     run code/s05a_sim_country_cv.py run code/grid_country_cv.json $CAL/calibration.json work/country_cv $S "$N"
 done

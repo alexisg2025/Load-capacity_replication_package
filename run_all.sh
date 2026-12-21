@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Reproduces every table and figure of the paper from data/ and the frozen simulation outputs in results/.
-# It also regenerates, with their seeds, the replications behind the confirmatory critical values c_iZ
+# It also regenerates, with their seeds, the replications behind the corrected critical values c_iZ of the main tests
 # (about 0.5 CPU hours) and checks that the aggregated tables agree with the frozen ones: text cells must be
 # identical and numeric cells may differ only by floating-point noise (relative tolerance 1e-9).
 #

@@ -17,6 +17,7 @@ The package reproduces every table and figure of the article and of its Suppleme
 | `run_revision.sh` | Rebuilds the revision analyses, including the critical values for total income (about 0.5 CPU hours); run after `run_all.sh` |
 | `run_simulations.sh` | Re-runs every Monte Carlo stage of the main analysis (several CPU hours) |
 | `VERIFICATION.md` | Checks that the code reproduces the results |
+| `CHRONOLOGY.md` | When each analysis was specified, and the role it plays in the article |
 
 ## Data
 
@@ -51,7 +52,7 @@ bash run_all.sh 2        # 2 = number of processes
 bash run_revision.sh 2
 ```
 
-`run_all.sh` rebuilds the decomposition, the estimates, the sensitivities, the diagnostics and the audit tables. It also regenerates with their seeds the 314,000 replications behind the confirmatory critical values c_iZ and stops if the aggregated tables do not agree with those in `results/country_cv/`. The other Monte Carlo stages are read from their frozen outputs in `results/`. `run_simulations.sh` re-runs them; with `--recalibrate` it also re-runs the calibration of the simulations.
+`run_all.sh` rebuilds the decomposition, the estimates, the sensitivities, the diagnostics and the audit tables. It also regenerates with their seeds the 314,000 replications behind the corrected critical values c_iZ of the main tests and stops if the aggregated tables do not agree with those in `results/country_cv/`. The other Monte Carlo stages are read from their frozen outputs in `results/`. `run_simulations.sh` re-runs them; with `--recalibrate` it also re-runs the calibration of the simulations.
 
 `run_revision.sh` copies the frozen outputs in `results/revision/` to `work/revision_frozen/`, re-runs every revision stage and compares each new output with its frozen copy.
 

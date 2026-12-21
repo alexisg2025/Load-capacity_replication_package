@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this package, please cite the article and the package."
 title: "What can the load capacity factor show about growth and sustainability? Replication package"
-version: "1.1"
+version: "1.1.1"
 type: dataset
 authors:
   - family-names: "Gaona Albito"
@@ -12,7 +12,7 @@ authors:
     given-names: "Jimmy Bladimir"
     affiliation: "Universidad Estatal Amazónica"
 license: [MIT, CC-BY-SA-4.0]
-date-released: 2026-12-16
+date-released: 2026-12-21
 keywords: [load capacity factor, ecological footprint, biocapacity, absolute decoupling, turning point, cointegrating polynomial regression, Andean Community]
 preferred-citation:
   type: article
